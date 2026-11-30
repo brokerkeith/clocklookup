@@ -1,0 +1,572 @@
+---
+import { majorCities } from "../data/cities";
+---
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Clocklookup.com — Exact Local Time, World Clocks & Meeting Planner</title>
+    <style>
+      :root {
+        --bg: #0f172a;
+        --card: #1e293b;
+        --card-alt: #162032;
+        --text: #f8fafc;
+        --muted: #94a3b8;
+        --accent: #38bdf8;
+        --border: #334155;
+        --day-bg: rgba(250, 204, 21, 0.14);
+        --day-text: #fde047;
+        --night-bg: rgba(129, 140, 248, 0.16);
+        --night-text: #c7d2fe;
+        --good-bg: rgba(34, 197, 94, 0.16);
+        --good-text: #86efac;
+        --warn-bg: rgba(251, 146, 60, 0.16);
+        --warn-text: #fdba74;
+      }
+      body.light {
+        --bg: #f1f5f9;
+        --card: #ffffff;
+        --card-alt: #f8fafc;
+        --text: #0f172a;
+        --muted: #475569;
+        --accent: #0284c7;
+        --border: #cbd5e1;
+        --day-bg: rgba(234, 179, 8, 0.18);
+        --day-text: #854d0e;
+        --night-bg: rgba(79, 70, 229, 0.14);
+        --night-text: #3730a3;
+        --good-bg: rgba(22, 163, 74, 0.14);
+        --good-text: #166534;
+        --warn-bg: rgba(234, 88, 12, 0.14);
+        --warn-text: #9a3412;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        font-family: system-ui, -apple-system, sans-serif;
+        background: var(--bg);
+        color: var(--text);
+        padding: 24px;
+        transition: background-color 0.2s ease, color 0.2s ease;
+      }
+      .wrap {
+        max-width: 1080px;
+        margin: 0 auto;
+      }
+      header {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: center;
+        gap: 16px;
+        margin-bottom: 24px;
+      }
+      .brand {
+        font-size: 1.65rem;
+        font-weight: 800;
+        color: var(--accent);
+        letter-spacing: -0.02em;
+      }
+      .tagline {
+        color: var(--muted);
+        font-size: 0.85rem;
+      }
+      .controls {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+      }
+      button {
+        background: var(--card);
+        color: var(--text);
+        border: 1px solid var(--border);
+        padding: 9px 14px;
+        border-radius: 8px;
+        cursor: pointer;
+        font-size: 0.9rem;
+        font-weight: 500;
+      }
+      button:hover {
+        border-color: var(--accent);
+      }
+      button.primary {
+        background: var(--accent);
+        color: #082f49;
+        border-color: var(--accent);
+        font-weight: 700;
+      }
+      .hero {
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 14px;
+        padding: 24px;
+        margin-bottom: 20px;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: center;
+        gap: 16px;
+      }
+      .label {
+        color: var(--muted);
+        font-size: 0.9rem;
+        margin-bottom: 6px;
+      }
+      .big-clock {
+        font-size: clamp(2.2rem, 6vw, 3.7rem);
+        font-weight: 800;
+        font-variant-numeric: tabular-nums;
+      }
+      .sub-info {
+        color: var(--muted);
+        margin-top: 6px;
+      }
+      .tools-row {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+        gap: 16px;
+        margin-bottom: 24px;
+      }
+      .tool-card {
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 14px;
+        padding: 20px;
+      }
+      .tool-title {
+        font-size: 1.05rem;
+        font-weight: 700;
+        margin: 0 0 12px 0;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 8px;
+      }
+      .select-pair {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+        margin-bottom: 14px;
+      }
+      select {
+        width: 100%;
+        padding: 9px 10px;
+        border-radius: 8px;
+        border: 1px solid var(--border);
+        background: var(--card-alt);
+        color: var(--text);
+        font-size: 0.9rem;
+      }
+      .slider-box {
+        margin-bottom: 14px;
+      }
+      input[type="range"] {
+        width: 100%;
+        accent-color: var(--accent);
+        cursor: pointer;
+      }
+      .compare-boxes {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+      }
+      .mini-box {
+        background: var(--card-alt);
+        border: 1px solid var(--border);
+        border-radius: 10px;
+        padding: 12px;
+      }
+      .mini-city {
+        font-size: 0.8rem;
+        color: var(--muted);
+      }
+      .mini-time {
+        font-size: 1.3rem;
+        font-weight: 700;
+        font-variant-numeric: tabular-nums;
+        margin-top: 2px;
+      }
+      .timer-display {
+        font-size: 2.3rem;
+        font-weight: 800;
+        font-variant-numeric: tabular-nums;
+        margin: 8px 0 14px 0;
+      }
+      .preset-row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin-bottom: 12px;
+      }
+      .preset-row button {
+        padding: 6px 10px;
+        font-size: 0.8rem;
+      }
+      .search-row {
+        margin-bottom: 18px;
+      }
+      input[type="search"] {
+        width: 100%;
+        padding: 12px 16px;
+        font-size: 1rem;
+        border-radius: 10px;
+        border: 1px solid var(--border);
+        background: var(--card);
+        color: var(--text);
+      }
+      input[type="search"]:focus {
+        outline: 2px solid var(--accent);
+        outline-offset: 1px;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+        gap: 16px;
+      }
+      .city-card {
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 12px;
+        padding: 18px;
+      }
+      .card-top {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        gap: 8px;
+        margin-bottom: 10px;
+      }
+      .city-name {
+        font-size: 1.15rem;
+        font-weight: 700;
+      }
+      .city-country {
+        color: var(--muted);
+        font-size: 0.85rem;
+      }
+      .badge {
+        font-size: 0.75rem;
+        font-weight: 600;
+        padding: 4px 8px;
+        border-radius: 999px;
+        white-space: nowrap;
+      }
+      .badge.day { background: var(--day-bg); color: var(--day-text); }
+      .badge.night { background: var(--night-bg); color: var(--night-text); }
+      .badge.good { background: var(--good-bg); color: var(--good-text); }
+      .badge.warn { background: var(--warn-bg); color: var(--warn-text); }
+      .city-time {
+        font-size: 1.6rem;
+        font-weight: 700;
+        font-variant-numeric: tabular-nums;
+      }
+      .city-date {
+        color: var(--muted);
+        font-size: 0.85rem;
+        margin-top: 4px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <header>
+        <div>
+          <div class="brand">Clocklookup.com</div>
+          <div class="tagline">Precision World Clocks, Meeting Overlap & Focus Tools</div>
+        </div>
+        <div class="controls">
+          <button id="themeToggle" type="button">Switch to Light Mode</button>
+          <button id="formatToggle" type="button">Switch to 24-Hour</button>
+        </div>
+      </header>
+
+      <section class="hero">
+        <div>
+          <div class="label">Your Exact Local Time (<span id="localZone"></span>)</div>
+          <div class="big-clock" id="localTime">--:--:--</div>
+          <div class="sub-info" id="localDate">Loading date...</div>
+        </div>
+        <span class="badge good">Live Synced</span>
+      </section>
+
+      <section class="tools-row">
+        <div class="tool-card">
+          <h2 class="tool-title">
+            <span>Meeting & Time-Zone Planner</span>
+            <span class="badge good" id="overlapStatus">Good Overlap</span>
+          </h2>
+          <div class="select-pair">
+            <select id="cityASelect" aria-label="First city">
+              {majorCities.map((c, idx) => (
+                <option value={c.timeZone} selected={idx === 0}>{c.name}</option>
+              ))}
+            </select>
+            <select id="cityBSelect" aria-label="Second city">
+              {majorCities.map((c, idx) => (
+                <option value={c.timeZone} selected={idx === 6}>{c.name}</option>
+              ))}
+            </select>
+          </div>
+          <div class="slider-box">
+            <div class="label">Slide UTC Hour to Compare Times: <strong id="utcLabel">14:00 UTC</strong></div>
+            <input id="hourSlider" type="range" min="0" max="23" value="14" />
+          </div>
+          <div class="compare-boxes">
+            <div class="mini-box">
+              <div class="mini-city" id="cityAName">New York</div>
+              <div class="mini-time" id="cityATime">--:--</div>
+            </div>
+            <div class="mini-box">
+              <div class="mini-city" id="cityBName">London</div>
+              <div class="mini-time" id="cityBTime">--:--</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="tool-card">
+          <h2 class="tool-title">
+            <span>Quick Focus Timer & Stopwatch</span>
+            <span class="badge day" id="timerModeLabel">Timer</span>
+          </h2>
+          <div class="timer-display" id="timerDisplay">25:00</div>
+          <div class="preset-row">
+            <button type="button" data-mins="5">5m Break</button>
+            <button type="button" data-mins="15">15m Sprint</button>
+            <button type="button" data-mins="25">25m Focus</button>
+            <button type="button" id="stopwatchModeBtn">Stopwatch</button>
+          </div>
+          <div class="controls">
+            <button type="button" class="primary" id="timerStartBtn">Start</button>
+            <button type="button" id="timerResetBtn">Reset</button>
+          </div>
+        </div>
+      </section>
+
+      <div class="search-row">
+        <input
+          id="citySearch"
+          type="search"
+          placeholder="Filter 24 world clocks by city, country, or region (e.g., Tokyo, London, Japan)..."
+          aria-label="Filter world clocks"
+        />
+      </div>
+
+      <section class="grid" id="worldGrid">
+        {majorCities.map((city) => (
+          <article
+            class="city-card"
+            data-search={`${city.name} ${city.country} ${city.timeZone}`.toLowerCase()}
+            data-tz={city.timeZone}
+          >
+            <div class="card-top">
+              <div>
+                <div class="city-name"><a href={} style="color: inherit; text-decoration: none;">{city.name}</a></div>
+                <div class="city-country">{city.country}</div>
+              </div>
+              <span class="badge night" data-period>Night</span>
+            </div>
+            <div class="city-time">--:--:--</div>
+            <div class="city-date">---</div>
+          </article>
+        ))}
+      </section>
+    </div>
+
+    <script is:inline>
+      let use24Hour = false;
+      const localZone = Intl.DateTimeFormat().resolvedOptions().timeZone || "UTC";
+      document.getElementById("localZone").textContent = localZone;
+
+      const themeBtn = document.getElementById("themeToggle");
+      themeBtn.addEventListener("click", () => {
+        document.body.classList.toggle("light");
+        const isLight = document.body.classList.contains("light");
+        themeBtn.textContent = isLight ? "Switch to Dark Mode" : "Switch to Light Mode";
+      });
+
+      const toggleBtn = document.getElementById("formatToggle");
+      toggleBtn.addEventListener("click", () => {
+        use24Hour = !use24Hour;
+        toggleBtn.textContent = use24Hour ? "Switch to 12-Hour" : "Switch to 24-Hour";
+        updateClocks();
+        updatePlanner();
+      });
+
+      const searchInput = document.getElementById("citySearch");
+      const cards = Array.from(document.querySelectorAll(".city-card"));
+      searchInput.addEventListener("input", () => {
+        const term = searchInput.value.trim().toLowerCase();
+        cards.forEach((card) => {
+          const matches = !term || card.dataset.search.includes(term);
+          card.style.display = matches ? "" : "none";
+        });
+      });
+
+      function formatTimeParts(date, timeZone) {
+        const timeStr = new Intl.DateTimeFormat("en-US", {
+          timeZone,
+          hour: "2-digit",
+          minute: "2-digit",
+          second: "2-digit",
+          hour12: !use24Hour,
+        }).format(date);
+
+        const dateStr = new Intl.DateTimeFormat("en-US", {
+          timeZone,
+          weekday: "short",
+          month: "short",
+          day: "numeric",
+          year: "numeric",
+        }).format(date);
+
+        const hour24 = parseInt(
+          new Intl.DateTimeFormat("en-GB", { timeZone, hour: "2-digit", hour12: false }).format(date),
+          10
+        );
+
+        return { timeStr, dateStr, isDaytime: hour24 >= 6 && hour24 < 18, hour24 };
+      }
+
+      function updateClocks() {
+        const now = new Date();
+        const localParts = formatTimeParts(now, localZone);
+        document.getElementById("localTime").textContent = localParts.timeStr;
+        document.getElementById("localDate").textContent = localParts.dateStr;
+
+        cards.forEach((card) => {
+          const tz = card.dataset.tz;
+          const parts = formatTimeParts(now, tz);
+          card.querySelector(".city-time").textContent = parts.timeStr;
+          card.querySelector(".city-date").textContent = parts.dateStr;
+
+          const badge = card.querySelector("[data-period]");
+          if (parts.isDaytime) {
+            badge.textContent = "Daylight";
+            badge.className = "badge day";
+          } else {
+            badge.textContent = "Night";
+            badge.className = "badge night";
+          }
+        });
+      }
+
+      // Meeting Planner Logic
+      const cityASelect = document.getElementById("cityASelect");
+      const cityBSelect = document.getElementById("cityBSelect");
+      const hourSlider = document.getElementById("hourSlider");
+
+      function updatePlanner() {
+        const utcHour = parseInt(hourSlider.value, 10);
+        document.getElementById("utcLabel").textContent = `${String(utcHour).padStart(2, "0")}:00 UTC`;
+
+        const sampleDate = new Date();
+        sampleDate.setUTCHours(utcHour, 0, 0, 0);
+
+        const tzA = cityASelect.value;
+        const tzB = cityBSelect.value;
+        document.getElementById("cityAName").textContent = cityASelect.options[cityASelect.selectedIndex].text;
+        document.getElementById("cityBName").textContent = cityBSelect.options[cityBSelect.selectedIndex].text;
+
+        const fmtOpts = { hour: "2-digit", minute: "2-digit", hour12: !use24Hour };
+        document.getElementById("cityATime").textContent = new Intl.DateTimeFormat("en-US", { ...fmtOpts, timeZone: tzA }).format(sampleDate);
+        document.getElementById("cityBTime").textContent = new Intl.DateTimeFormat("en-US", { ...fmtOpts, timeZone: tzB }).format(sampleDate);
+
+        const hA = parseInt(new Intl.DateTimeFormat("en-GB", { timeZone: tzA, hour: "2-digit", hour12: false }).format(sampleDate), 10);
+        const hB = parseInt(new Intl.DateTimeFormat("en-GB", { timeZone: tzB, hour: "2-digit", hour12: false }).format(sampleDate), 10);
+
+        const statusBadge = document.getElementById("overlapStatus");
+        const bothWork = hA >= 9 && hA <= 17 && hB >= 9 && hB <= 17;
+        const bothAwake = hA >= 7 && hA <= 22 && hB >= 7 && hB <= 22;
+
+        if (bothWork) {
+          statusBadge.textContent = "Prime Work Overlap";
+          statusBadge.className = "badge good";
+        } else if (bothAwake) {
+          statusBadge.textContent = "Awake / Flexible";
+          statusBadge.className = "badge day";
+        } else {
+          statusBadge.textContent = "Off-Hours / Sleep";
+          statusBadge.className = "badge warn";
+        }
+      }
+
+      cityASelect.addEventListener("change", updatePlanner);
+      cityBSelect.addEventListener("change", updatePlanner);
+      hourSlider.addEventListener("input", updatePlanner);
+
+      // Timer & Stopwatch Logic
+      let isStopwatch = false;
+      let timerSeconds = 25 * 60;
+      let initialTimerSeconds = 25 * 60;
+      let timerRunning = false;
+      let timerInterval = null;
+
+      const timerDisplay = document.getElementById("timerDisplay");
+      const timerStartBtn = document.getElementById("timerStartBtn");
+      const timerModeLabel = document.getElementById("timerModeLabel");
+
+      function renderTimer() {
+        const mins = Math.floor(timerSeconds / 60);
+        const secs = timerSeconds % 60;
+        timerDisplay.textContent = `${String(mins).padStart(2, "0")}:${String(secs).padStart(2, "0")}`;
+      }
+
+      function stopTimer() {
+        timerRunning = false;
+        clearInterval(timerInterval);
+        timerStartBtn.textContent = "Start";
+      }
+
+      timerStartBtn.addEventListener("click", () => {
+        if (timerRunning) {
+          stopTimer();
+          return;
+        }
+        timerRunning = true;
+        timerStartBtn.textContent = "Pause";
+        timerInterval = setInterval(() => {
+          if (isStopwatch) {
+            timerSeconds += 1;
+            renderTimer();
+          } else if (timerSeconds > 0) {
+            timerSeconds -= 1;
+            renderTimer();
+          } else {
+            stopTimer();
+          }
+        }, 1000);
+      });
+
+      document.getElementById("timerResetBtn").addEventListener("click", () => {
+        stopTimer();
+        timerSeconds = isStopwatch ? 0 : initialTimerSeconds;
+        renderTimer();
+      });
+
+      document.querySelectorAll("[data-mins]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          stopTimer();
+          isStopwatch = false;
+          timerModeLabel.textContent = "Timer";
+          initialTimerSeconds = parseInt(btn.dataset.mins, 10) * 60;
+          timerSeconds = initialTimerSeconds;
+          renderTimer();
+        });
+      });
+
+      document.getElementById("stopwatchModeBtn").addEventListener("click", () => {
+        stopTimer();
+        isStopwatch = true;
+        timerModeLabel.textContent = "Stopwatch";
+        timerSeconds = 0;
+        renderTimer();
+      });
+
+      updateClocks();
+      updatePlanner();
+      renderTimer();
+      setInterval(updateClocks, 1000);
+    </script>
+  </body>
+</html>

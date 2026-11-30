@@ -1,0 +1,137 @@
+---
+import { majorCities, type CityInfo } from "../../data/cities";
+
+export function getStaticPaths() {
+  return majorCities.map((city) => ({
+    params: { city: city.slug },
+    props: { city },
+  }));
+}
+
+interface Props {
+  city: CityInfo;
+}
+
+const { city } = Astro.props;
+---
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Current Time in {city.name}, {city.country} — Clocklookup.com</title>
+    <meta
+      name="description"
+      content={`Live exact time, date, daylight status, and time zone details for ${city.name}, ${city.country} (${city.timeZone}) on Clocklookup.com.`}
+    />
+    <style>
+      :root {
+        --bg: #0f172a;
+        --card: #1e293b;
+        --text: #f8fafc;
+        --muted: #94a3b8;
+        --accent: #38bdf8;
+        --border: #334155;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        font-family: system-ui, -apple-system, sans-serif;
+        background: var(--bg);
+        color: var(--text);
+        padding: 24px;
+      }
+      .wrap {
+        max-width: 840px;
+        margin: 0 auto;
+      }
+      .top-bar {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 12px;
+        margin-bottom: 24px;
+      }
+      a {
+        color: var(--accent);
+        text-decoration: none;
+        font-weight: 600;
+      }
+      a:hover {
+        text-decoration: underline;
+      }
+      button {
+        background: var(--card);
+        color: var(--text);
+        border: 1px solid var(--border);
+        padding: 9px 14px;
+        border-radius: 8px;
+        cursor: pointer;
+      }
+      .card {
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 14px;
+        padding: 24px;
+        margin-bottom: 20px;
+      }
+      .muted {
+        color: var(--muted);
+      }
+      .clock {
+        font-size: clamp(2.2rem, 6vw, 3.6rem);
+        font-weight: 800;
+        font-variant-numeric: tabular-nums;
+        margin: 10px 0;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <div class="top-bar">
+        <a href="/">← Back to All World Clocks</a>
+        <button id="formatToggle" type="button">Switch to 24-Hour</button>
+      </div>
+
+      <section class="card">
+        <div class="muted">{city.country} • {city.timeZone}</div>
+        <h1>Current Time in {city.name}</h1>
+        <div class="clock" id="cityClock">--:--:--</div>
+        <div class="muted" id="cityDate">Loading date...</div>
+        <p class="muted" style="margin-top: 16px;">{city.summary}</p>
+      </section>
+    </div>
+
+    <script is:inline define:vars={{ tz: city.timeZone }}>
+      let use24Hour = false;
+      const toggleBtn = document.getElementById("formatToggle");
+      toggleBtn.addEventListener("click", () => {
+        use24Hour = !use24Hour;
+        toggleBtn.textContent = use24Hour ? "Switch to 12-Hour" : "Switch to 24-Hour";
+        render();
+      });
+
+      function render() {
+        const now = new Date();
+        document.getElementById("cityClock").textContent = new Intl.DateTimeFormat("en-US", {
+          timeZone: tz,
+          hour: "2-digit",
+          minute: "2-digit",
+          second: "2-digit",
+          hour12: !use24Hour,
+        }).format(now);
+
+        document.getElementById("cityDate").textContent = new Intl.DateTimeFormat("en-US", {
+          timeZone: tz,
+          weekday: "long",
+          month: "long",
+          day: "numeric",
+          year: "numeric",
+        }).format(now);
+      }
+
+      render();
+      setInterval(render, 1000);
+    </script>
+  </body>
+</html>
