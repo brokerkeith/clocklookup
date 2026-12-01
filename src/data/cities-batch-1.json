@@ -215,5 +215,215 @@
     "country": "Malaysia",
     "timeZone": "Asia/Kuala_Lumpur",
     "summary": "Malaysia Time commercial capital and Southeast Asian aviation crossroads."
+  },
+  {
+    "slug": "brussels",
+    "name": "Brussels",
+    "country": "Belgium",
+    "timeZone": "Europe/Brussels",
+    "summary": "Central European Time capital of the European Union and Belgian diplomacy."
+  },
+  {
+    "slug": "budapest",
+    "name": "Budapest",
+    "country": "Hungary",
+    "timeZone": "Europe/Budapest",
+    "summary": "Central European Time Danube river capital and Central European travel hub."
+  },
+  {
+    "slug": "bucharest",
+    "name": "Bucharest",
+    "country": "Romania",
+    "timeZone": "Europe/Bucharest",
+    "summary": "Eastern European Time capital and growing southeastern European tech hub."
+  },
+  {
+    "slug": "sofia",
+    "name": "Sofia",
+    "country": "Bulgaria",
+    "timeZone": "Europe/Sofia",
+    "summary": "Eastern European Time capital at the foot of Mount Vitosha in the Balkans."
+  },
+  {
+    "slug": "belgrade",
+    "name": "Belgrade",
+    "country": "Serbia",
+    "timeZone": "Europe/Belgrade",
+    "summary": "Central European Time crossroads at the confluence of the Danube and Sava rivers."
+  },
+  {
+    "slug": "zagreb",
+    "name": "Zagreb",
+    "country": "Croatia",
+    "timeZone": "Europe/Zagreb",
+    "summary": "Central European Time capital and Adriatic gateway city in Croatia."
+  },
+  {
+    "slug": "reykjavik",
+    "name": "Reykjavik",
+    "country": "Iceland",
+    "timeZone": "Atlantic/Reykjavik",
+    "summary": "Greenwich Mean Time year-round North Atlantic capital and aviation stopover."
+  },
+  {
+    "slug": "edinburgh",
+    "name": "Edinburgh",
+    "country": "United Kingdom",
+    "timeZone": "Europe/London",
+    "summary": "Greenwich Mean Time Scottish capital known for finance, festivals, and heritage."
+  },
+  {
+    "slug": "manchester",
+    "name": "Manchester",
+    "country": "United Kingdom",
+    "timeZone": "Europe/London",
+    "summary": "Greenwich Mean Time northern UK commercial, media, and football hub."
+  },
+  {
+    "slug": "birmingham-uk",
+    "name": "Birmingham",
+    "country": "United Kingdom",
+    "timeZone": "Europe/London",
+    "summary": "Greenwich Mean Time central England transport, manufacturing, and business hub."
+  },
+  {
+    "slug": "casablanca",
+    "name": "Casablanca",
+    "country": "Morocco",
+    "timeZone": "Africa/Casablanca",
+    "summary": "West European Time Atlantic port and Morocco's largest commercial city."
+  },
+  {
+    "slug": "lagos",
+    "name": "Lagos",
+    "country": "Nigeria",
+    "timeZone": "Africa/Lagos",
+    "summary": "West Africa Time economic powerhouse and coastal tech and media hub."
+  },
+  {
+    "slug": "accra",
+    "name": "Accra",
+    "country": "Ghana",
+    "timeZone": "Africa/Accra",
+    "summary": "Greenwich Mean Time West African capital and Gulf of Guinea business center."
+  },
+  {
+    "slug": "addis-ababa",
+    "name": "Addis Ababa",
+    "country": "Ethiopia",
+    "timeZone": "Africa/Addis_Ababa",
+    "summary": "East Africa Time diplomatic capital and major African airline hub."
+  },
+  {
+    "slug": "doha",
+    "name": "Doha",
+    "country": "Qatar",
+    "timeZone": "Asia/Qatar",
+    "summary": "Arabia Standard Time Persian Gulf capital and international aviation hub."
+  },
+  {
+    "slug": "abu-dhabi",
+    "name": "Abu Dhabi",
+    "country": "United Arab Emirates",
+    "timeZone": "Asia/Dubai",
+    "summary": "Gulf Standard Time capital of the UAE and global energy and finance center."
+  },
+  {
+    "slug": "muscat",
+    "name": "Muscat",
+    "country": "Oman",
+    "timeZone": "Asia/Muscat",
+    "summary": "Gulf Standard Time coastal capital of Oman on the Gulf of Oman."
+  },
+  {
+    "slug": "amman",
+    "name": "Amman",
+    "country": "Jordan",
+    "timeZone": "Asia/Amman",
+    "summary": "Arabia Standard Time Levant business, medical, and regional travel center."
+  },
+  {
+    "slug": "tel-aviv",
+    "name": "Tel Aviv",
+    "country": "Israel",
+    "timeZone": "Asia/Jerusalem",
+    "summary": "Israel Standard Time Mediterranean coastal tech, startup, and cultural hub."
+  },
+  {
+    "slug": "delhi",
+    "name": "Delhi",
+    "country": "India",
+    "timeZone": "Asia/Kolkata",
+    "summary": "India Standard Time northern Indian metropolitan capital and government center."
+  },
+  {
+    "slug": "bengaluru",
+    "name": "Bengaluru",
+    "country": "India",
+    "timeZone": "Asia/Kolkata",
+    "summary": "India Standard Time southern Indian software, aerospace, and startup hub."
+  },
+  {
+    "slug": "chennai",
+    "name": "Chennai",
+    "country": "India",
+    "timeZone": "Asia/Kolkata",
+    "summary": "India Standard Time Bay of Bengal manufacturing, auto, and IT center."
+  },
+  {
+    "slug": "ho-chi-minh-city",
+    "name": "Ho Chi Minh City",
+    "country": "Vietnam",
+    "timeZone": "Asia/Ho_Chi_Minh",
+    "summary": "Indochina Time southern Vietnamese commercial, trade, and aviation hub."
+  },
+  {
+    "slug": "hanoi",
+    "name": "Hanoi",
+    "country": "Vietnam",
+    "timeZone": "Asia/Ho_Chi_Minh",
+    "summary": "Indochina Time capital of Vietnam on the Red River delta."
+  },
+  {
+    "slug": "taipei",
+    "name": "Taipei",
+    "country": "Taiwan",
+    "timeZone": "Asia/Taipei",
+    "summary": "Taipei Standard Time East Asian semiconductor, electronics, and transit hub."
+  },
+  {
+    "slug": "osaka",
+    "name": "Osaka",
+    "country": "Japan",
+    "timeZone": "Asia/Tokyo",
+    "summary": "Japan Standard Time Kansai commercial, culinary, and rail hub in western Japan."
+  },
+  {
+    "slug": "melbourne",
+    "name": "Melbourne",
+    "country": "Australia",
+    "timeZone": "Australia/Melbourne",
+    "summary": "Australian Eastern Time southeastern cultural, financial, and sporting capital."
+  },
+  {
+    "slug": "brisbane",
+    "name": "Brisbane",
+    "country": "Australia",
+    "timeZone": "Australia/Brisbane",
+    "summary": "Australian Eastern Standard Time Queensland river city and Asia-Pacific gateway."
+  },
+  {
+    "slug": "perth",
+    "name": "Perth",
+    "country": "Australia",
+    "timeZone": "Australia/Perth",
+    "summary": "Australian Western Standard Time Indian Ocean capital of Western Australia."
+  },
+  {
+    "slug": "honolulu",
+    "name": "Honolulu",
+    "country": "United States",
+    "timeZone": "Pacific/Honolulu",
+    "summary": "Hawaii-Aleutian Standard Time Pacific island capital and transpacific aviation hub."
   }
 ]
