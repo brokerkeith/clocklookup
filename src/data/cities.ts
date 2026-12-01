@@ -1,3 +1,4 @@
+import batch1 from "./cities-batch-1.json";
 export interface CityInfo {
   slug: string;
   name: string;
@@ -20,7 +21,6 @@ export const majorCities: CityInfo[] = [
   { slug: "rome", name: "Rome", country: "Italy", timeZone: "Europe/Rome", summary: "Central European Time capital of Italy." },
   { slug: "zurich", name: "Zurich", country: "Switzerland", timeZone: "Europe/Zurich", summary: "Central European Time banking and travel hub." },
   { slug: "cairo", name: "Cairo", country: "Egypt", timeZone: "Africa/Cairo", summary: "Eastern European Time capital of Egypt." },
-  { slug: "johannesburg", name: "Johannesburg", country: "South Africa", timeZone: "Africa/Johannesburg", summary: "South Africa Standard Time economic hub." },
   { slug: "dubai", name: "Dubai", country: "UAE", timeZone: "Asia/Dubai", summary: "Gulf Standard Time global aviation and trade hub." },
   { slug: "riyadh", name: "Riyadh", country: "Saudi Arabia", timeZone: "Asia/Riyadh", summary: "Arabia Standard Time capital of Saudi Arabia." },
   { slug: "mumbai", name: "Mumbai", country: "India", timeZone: "Asia/Kolkata", summary: "India Standard Time financial and entertainment center." },
@@ -31,4 +31,16 @@ export const majorCities: CityInfo[] = [
   { slug: "tokyo", name: "Tokyo", country: "Japan", timeZone: "Asia/Tokyo", summary: "Japan Standard Time capital of Japan." },
   { slug: "sydney", name: "Sydney", country: "Australia", timeZone: "Australia/Sydney", summary: "Australian Eastern Time major city in New South Wales." },
   { slug: "auckland", name: "Auckland", country: "New Zealand", timeZone: "Pacific/Auckland", summary: "New Zealand Time major city in the Southern Hemisphere." },
+{
+    "slug": "johannesburg",
+    "name": "Johannesburg",
+    "country": "South Africa",
+    "timeZone": "Africa/Johannesburg",
+    "summary": "South Africa Standard Time hub for business, finance, and southern African travel."
+  }
+];
+
+export const allCities: CityInfo[] = [
+  ...majorCities,
+  ...(batch1 as CityInfo[]),
 ];

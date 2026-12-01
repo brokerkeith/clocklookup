@@ -1,0 +1,219 @@
+[
+  {
+    "slug": "nairobi",
+    "name": "Nairobi",
+    "country": "Kenya",
+    "timeZone": "Africa/Nairobi",
+    "summary": "East Africa Time hub for regional business, wildlife travel, and tech."
+  },
+  {
+    "slug": "lima",
+    "name": "Lima",
+    "country": "Peru",
+    "timeZone": "America/Lima",
+    "summary": "Peru Time coastal capital and Pacific aviation hub."
+  },
+  {
+    "slug": "dublin",
+    "name": "Dublin",
+    "country": "Ireland",
+    "timeZone": "Europe/Dublin",
+    "summary": "Irish Standard Time and Greenwich Mean Time European tech and travel center."
+  },
+  {
+    "slug": "vancouver",
+    "name": "Vancouver",
+    "country": "Canada",
+    "timeZone": "America/Vancouver",
+    "summary": "Pacific Time coastal hub for Canadian trade, film, and West Coast travel."
+  },
+  {
+    "slug": "cape-town",
+    "name": "Cape Town",
+    "country": "South Africa",
+    "timeZone": "Africa/Johannesburg",
+    "summary": "South Africa Standard Time port city and southern African travel destination."
+  },
+  {
+    "slug": "stockholm",
+    "name": "Stockholm",
+    "country": "Sweden",
+    "timeZone": "Europe/Stockholm",
+    "summary": "Central European Time capital and Nordic business and tech center."
+  },
+  {
+    "slug": "istanbul",
+    "name": "Istanbul",
+    "country": "Turkey",
+    "timeZone": "Europe/Istanbul",
+    "summary": "Turkey Time transcontinental hub bridging Europe and Asia across the Bosphorus."
+  },
+  {
+    "slug": "amsterdam",
+    "name": "Amsterdam",
+    "country": "Netherlands",
+    "timeZone": "Europe/Amsterdam",
+    "summary": "Central European Time center for European logistics, finance, and air travel."
+  },
+  {
+    "slug": "frankfurt",
+    "name": "Frankfurt",
+    "country": "Germany",
+    "timeZone": "Europe/Berlin",
+    "summary": "Central European Time financial capital and major European aviation hub."
+  },
+  {
+    "slug": "milan",
+    "name": "Milan",
+    "country": "Italy",
+    "timeZone": "Europe/Rome",
+    "summary": "Central European Time hub for Italian finance, design, and northern industry."
+  },
+  {
+    "slug": "barcelona",
+    "name": "Barcelona",
+    "country": "Spain",
+    "timeZone": "Europe/Madrid",
+    "summary": "Central European Time Mediterranean port, tech center, and travel destination."
+  },
+  {
+    "slug": "lisbon",
+    "name": "Lisbon",
+    "country": "Portugal",
+    "timeZone": "Europe/Lisbon",
+    "summary": "Western European Time Atlantic coastal capital and European remote-work hub."
+  },
+  {
+    "slug": "athens",
+    "name": "Athens",
+    "country": "Greece",
+    "timeZone": "Europe/Athens",
+    "summary": "Eastern European Time capital and Mediterranean shipping and tourism center."
+  },
+  {
+    "slug": "warsaw",
+    "name": "Warsaw",
+    "country": "Poland",
+    "timeZone": "Europe/Warsaw",
+    "summary": "Central European Time business and technology hub in Central Europe."
+  },
+  {
+    "slug": "prague",
+    "name": "Prague",
+    "country": "Czech Republic",
+    "timeZone": "Europe/Prague",
+    "summary": "Central European Time capital and historic Central European rail and travel hub."
+  },
+  {
+    "slug": "vienna",
+    "name": "Vienna",
+    "country": "Austria",
+    "timeZone": "Europe/Vienna",
+    "summary": "Central European Time diplomatic, cultural, and business center."
+  },
+  {
+    "slug": "oslo",
+    "name": "Oslo",
+    "country": "Norway",
+    "timeZone": "Europe/Oslo",
+    "summary": "Central European Time Nordic maritime, energy, and innovation capital."
+  },
+  {
+    "slug": "copenhagen",
+    "name": "Copenhagen",
+    "country": "Denmark",
+    "timeZone": "Europe/Copenhagen",
+    "summary": "Central European Time Scandinavian gateway and design hub."
+  },
+  {
+    "slug": "helsinki",
+    "name": "Helsinki",
+    "country": "Finland",
+    "timeZone": "Europe/Helsinki",
+    "summary": "Eastern European Time Baltic capital and Northern European tech center."
+  },
+  {
+    "slug": "buenos-aires",
+    "name": "Buenos Aires",
+    "country": "Argentina",
+    "timeZone": "America/Argentina/Buenos_Aires",
+    "summary": "Argentina Time cultural and financial capital on the Rio de la Plata."
+  },
+  {
+    "slug": "santiago",
+    "name": "Santiago",
+    "country": "Chile",
+    "timeZone": "America/Santiago",
+    "summary": "Chile Time Andean capital and South American mining and finance center."
+  },
+  {
+    "slug": "bogota",
+    "name": "Bogotá",
+    "country": "Colombia",
+    "timeZone": "America/Bogota",
+    "summary": "Colombia Time capital and northern South American aviation hub."
+  },
+  {
+    "slug": "montreal",
+    "name": "Montreal",
+    "country": "Canada",
+    "timeZone": "America/Toronto",
+    "summary": "Eastern Time bilingual Canadian hub for aerospace, AI, and culture."
+  },
+  {
+    "slug": "houston",
+    "name": "Houston",
+    "country": "United States",
+    "timeZone": "America/Chicago",
+    "summary": "Central Time global energy, aerospace, and medical center in Texas."
+  },
+  {
+    "slug": "dallas",
+    "name": "Dallas",
+    "country": "United States",
+    "timeZone": "America/Chicago",
+    "summary": "Central Time North Texas corporate, telecommunications, and aviation hub."
+  },
+  {
+    "slug": "miami",
+    "name": "Miami",
+    "country": "United States",
+    "timeZone": "America/New_York",
+    "summary": "Eastern Time gateway between the United States and Latin America."
+  },
+  {
+    "slug": "san-francisco",
+    "name": "San Francisco",
+    "country": "United States",
+    "timeZone": "America/Los_Angeles",
+    "summary": "Pacific Time Bay Area center for global technology and venture capital."
+  },
+  {
+    "slug": "seattle",
+    "name": "Seattle",
+    "country": "United States",
+    "timeZone": "America/Los_Angeles",
+    "summary": "Pacific Time Pacific Northwest hub for cloud computing, aviation, and trade."
+  },
+  {
+    "slug": "jakarta",
+    "name": "Jakarta",
+    "country": "Indonesia",
+    "timeZone": "Asia/Jakarta",
+    "summary": "Western Indonesia Time capital and Southeast Asian economic center."
+  },
+  {
+    "slug": "manila",
+    "name": "Manila",
+    "country": "Philippines",
+    "timeZone": "Asia/Manila",
+    "summary": "Philippine Time capital and major Asia-Pacific business and maritime hub."
+  },
+  {
+    "slug": "kuala-lumpur",
+    "name": "Kuala Lumpur",
+    "country": "Malaysia",
+    "timeZone": "Asia/Kuala_Lumpur",
+    "summary": "Malaysia Time commercial capital and Southeast Asian aviation crossroads."
+  }
+]

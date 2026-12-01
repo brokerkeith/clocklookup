@@ -1,8 +1,8 @@
 ---
-import { majorCities, type CityInfo } from "../../data/cities";
+import { allCities, type CityInfo } from "../../data/cities";
 
 export function getStaticPaths() {
-  return majorCities.map((city) => ({
+  return allCities.map((city) => ({
     params: { city: city.slug },
     props: { city },
   }));
