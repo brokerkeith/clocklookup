@@ -761,5 +761,705 @@
     "country": "Fiji",
     "timeZone": "Pacific/Fiji",
     "summary": "Fiji Time capital and South Pacific port city of Fiji."
+  },
+  {
+    "slug": "rotterdam-nl",
+    "name": "Rotterdam",
+    "country": "Netherlands",
+    "timeZone": "Europe/Amsterdam",
+    "summary": "Central European Time European port city and maritime logistics center."
+  },
+  {
+    "slug": "the-hague",
+    "name": "The Hague",
+    "country": "Netherlands",
+    "timeZone": "Europe/Amsterdam",
+    "summary": "Central European Time Dutch seat of government and international justice city."
+  },
+  {
+    "slug": "utrecht",
+    "name": "Utrecht",
+    "country": "Netherlands",
+    "timeZone": "Europe/Amsterdam",
+    "summary": "Central European Time central Dutch rail, university, and commercial city."
+  },
+  {
+    "slug": "eindhoven",
+    "name": "Eindhoven",
+    "country": "Netherlands",
+    "timeZone": "Europe/Amsterdam",
+    "summary": "Central European Time southern Dutch technology, design, and engineering hub."
+  },
+  {
+    "slug": "ghent",
+    "name": "Ghent",
+    "country": "Belgium",
+    "timeZone": "Europe/Brussels",
+    "summary": "Central European Time Flemish university, port, and historic city in Belgium."
+  },
+  {
+    "slug": "liege",
+    "name": "Liège",
+    "country": "Belgium",
+    "timeZone": "Europe/Brussels",
+    "summary": "Central European Time Meuse Valley industrial and transport city in Wallonia."
+  },
+  {
+    "slug": "basel",
+    "name": "Basel",
+    "country": "Switzerland",
+    "timeZone": "Europe/Zurich",
+    "summary": "Central European Time Rhine border city and Swiss pharmaceutical hub."
+  },
+  {
+    "slug": "bern",
+    "name": "Bern",
+    "country": "Switzerland",
+    "timeZone": "Europe/Zurich",
+    "summary": "Central European Time federal capital of Switzerland on the Aare River."
+  },
+  {
+    "slug": "lausanne",
+    "name": "Lausanne",
+    "country": "Switzerland",
+    "timeZone": "Europe/Zurich",
+    "summary": "Central European Time Lake Geneva city in western Switzerland."
+  },
+  {
+    "slug": "salzburg",
+    "name": "Salzburg",
+    "country": "Austria",
+    "timeZone": "Europe/Vienna",
+    "summary": "Central European Time Austrian city near the German border known for music and heritage."
+  },
+  {
+    "slug": "graz",
+    "name": "Graz",
+    "country": "Austria",
+    "timeZone": "Europe/Vienna",
+    "summary": "Central European Time Styrian capital and second-largest city in Austria."
+  },
+  {
+    "slug": "innsbruck",
+    "name": "Innsbruck",
+    "country": "Austria",
+    "timeZone": "Europe/Vienna",
+    "summary": "Central European Time Tyrolean capital in the Austrian Alps."
+  },
+  {
+    "slug": "stuttgart",
+    "name": "Stuttgart",
+    "country": "Germany",
+    "timeZone": "Europe/Berlin",
+    "summary": "Central European Time southwestern German automotive and engineering hub."
+  },
+  {
+    "slug": "dusseldorf",
+    "name": "Düsseldorf",
+    "country": "Germany",
+    "timeZone": "Europe/Berlin",
+    "summary": "Central European Time Rhine business, fashion, and trade fair city."
+  },
+  {
+    "slug": "leipzig",
+    "name": "Leipzig",
+    "country": "Germany",
+    "timeZone": "Europe/Berlin",
+    "summary": "Central European Time eastern German cultural, trade, and logistics hub."
+  },
+  {
+    "slug": "dresden",
+    "name": "Dresden",
+    "country": "Germany",
+    "timeZone": "Europe/Berlin",
+    "summary": "Central European Time Elbe River city and semiconductor center in Saxony."
+  },
+  {
+    "slug": "nuremberg",
+    "name": "Nuremberg",
+    "country": "Germany",
+    "timeZone": "Europe/Berlin",
+    "summary": "Central European Time Franconian commercial and transit city in Bavaria."
+  },
+  {
+    "slug": "bremen",
+    "name": "Bremen",
+    "country": "Germany",
+    "timeZone": "Europe/Berlin",
+    "summary": "Central European Time northern German port, aerospace, and maritime city."
+  },
+  {
+    "slug": "toulouse",
+    "name": "Toulouse",
+    "country": "France",
+    "timeZone": "Europe/Paris",
+    "summary": "Central European Time southwestern French aerospace and university hub."
+  },
+  {
+    "slug": "bordeaux",
+    "name": "Bordeaux",
+    "country": "France",
+    "timeZone": "Europe/Paris",
+    "summary": "Central European Time Garonne River city and southwestern French trade hub."
+  },
+  {
+    "slug": "lille",
+    "name": "Lille",
+    "country": "France",
+    "timeZone": "Europe/Paris",
+    "summary": "Central European Time northern French rail and cross-border commercial hub."
+  },
+  {
+    "slug": "nantes",
+    "name": "Nantes",
+    "country": "France",
+    "timeZone": "Europe/Paris",
+    "summary": "Central European Time Loire Valley city in western France."
+  },
+  {
+    "slug": "strasbourg",
+    "name": "Strasbourg",
+    "country": "France",
+    "timeZone": "Europe/Paris",
+    "summary": "Central European Time Rhine border city and European institution seat."
+  },
+  {
+    "slug": "bilbao",
+    "name": "Bilbao",
+    "country": "Spain",
+    "timeZone": "Europe/Madrid",
+    "summary": "Central European Time Basque Country port and northern Spanish cultural hub."
+  },
+  {
+    "slug": "malaga",
+    "name": "Málaga",
+    "country": "Spain",
+    "timeZone": "Europe/Madrid",
+    "summary": "Central European Time Costa del Sol coastal and aviation hub in southern Spain."
+  },
+  {
+    "slug": "zaragoza",
+    "name": "Zaragoza",
+    "country": "Spain",
+    "timeZone": "Europe/Madrid",
+    "summary": "Central European Time Ebro Valley logistics and commercial city in Spain."
+  },
+  {
+    "slug": "palma-de-mallorca",
+    "name": "Palma de Mallorca",
+    "country": "Spain",
+    "timeZone": "Europe/Madrid",
+    "summary": "Central European Time Balearic Islands capital and Mediterranean travel hub."
+  },
+  {
+    "slug": "turin",
+    "name": "Turin",
+    "country": "Italy",
+    "timeZone": "Europe/Rome",
+    "summary": "Central European Time Piedmont industrial, engineering, and alpine city in Italy."
+  },
+  {
+    "slug": "bologna",
+    "name": "Bologna",
+    "country": "Italy",
+    "timeZone": "Europe/Rome",
+    "summary": "Central European Time Emilia-Romagna rail, university, and culinary hub."
+  },
+  {
+    "slug": "palermo",
+    "name": "Palermo",
+    "country": "Italy",
+    "timeZone": "Europe/Rome",
+    "summary": "Central European Time Sicilian capital and southern Mediterranean port."
+  },
+  {
+    "slug": "genoa",
+    "name": "Genoa",
+    "country": "Italy",
+    "timeZone": "Europe/Rome",
+    "summary": "Central European Time Ligurian Sea port city in northwestern Italy."
+  },
+  {
+    "slug": "verona",
+    "name": "Verona",
+    "country": "Italy",
+    "timeZone": "Europe/Rome",
+    "summary": "Central European Time northern Italian logistics and historic travel city."
+  },
+  {
+    "slug": "braga",
+    "name": "Braga",
+    "country": "Portugal",
+    "timeZone": "Europe/Lisbon",
+    "summary": "Western European Time northern Portuguese university and tech city."
+  },
+  {
+    "slug": "coimbra",
+    "name": "Coimbra",
+    "country": "Portugal",
+    "timeZone": "Europe/Lisbon",
+    "summary": "Western European Time Mondego River university city in central Portugal."
+  },
+  {
+    "slug": "wroclaw",
+    "name": "Wrocław",
+    "country": "Poland",
+    "timeZone": "Europe/Warsaw",
+    "summary": "Central European Time Oder River business and tech hub in western Poland."
+  },
+  {
+    "slug": "poznan",
+    "name": "Poznań",
+    "country": "Poland",
+    "timeZone": "Europe/Warsaw",
+    "summary": "Central European Time western Polish trade fair and commercial hub."
+  },
+  {
+    "slug": "lodz",
+    "name": "Łódź",
+    "country": "Poland",
+    "timeZone": "Europe/Warsaw",
+    "summary": "Central European Time central Polish logistics and university city."
+  },
+  {
+    "slug": "gothenburg",
+    "name": "Gothenburg",
+    "country": "Sweden",
+    "timeZone": "Europe/Stockholm",
+    "summary": "Central European Time west-coast Swedish port and automotive hub."
+  },
+  {
+    "slug": "malmo",
+    "name": "Malmö",
+    "country": "Sweden",
+    "timeZone": "Europe/Stockholm",
+    "summary": "Central European Time southern Swedish city linked across the Øresund to Copenhagen."
+  },
+  {
+    "slug": "bergen",
+    "name": "Bergen",
+    "country": "Norway",
+    "timeZone": "Europe/Oslo",
+    "summary": "Central European Time western Norwegian fjord gateway and maritime city."
+  },
+  {
+    "slug": "trondheim",
+    "name": "Trondheim",
+    "country": "Norway",
+    "timeZone": "Europe/Oslo",
+    "summary": "Central European Time mid-Norwegian research, engineering, and coastal city."
+  },
+  {
+    "slug": "aarhus",
+    "name": "Aarhus",
+    "country": "Denmark",
+    "timeZone": "Europe/Copenhagen",
+    "summary": "Central European Time Jutland port and second-largest city in Denmark."
+  },
+  {
+    "slug": "tampere",
+    "name": "Tampere",
+    "country": "Finland",
+    "timeZone": "Europe/Helsinki",
+    "summary": "Eastern European Time southern Finnish lake city and industrial tech hub."
+  },
+  {
+    "slug": "turku",
+    "name": "Turku",
+    "country": "Finland",
+    "timeZone": "Europe/Helsinki",
+    "summary": "Eastern European Time southwestern Finnish archipelago port city."
+  },
+  {
+    "slug": "cork",
+    "name": "Cork",
+    "country": "Ireland",
+    "timeZone": "Europe/Dublin",
+    "summary": "Greenwich Mean Time southern Irish harbour city and pharma/tech hub."
+  },
+  {
+    "slug": "galway",
+    "name": "Galway",
+    "country": "Ireland",
+    "timeZone": "Europe/Dublin",
+    "summary": "Greenwich Mean Time western Irish coastal city on Galway Bay."
+  },
+  {
+    "slug": "leeds",
+    "name": "Leeds",
+    "country": "United Kingdom",
+    "timeZone": "Europe/London",
+    "summary": "Greenwich Mean Time Yorkshire legal, financial, and retail hub in northern England."
+  },
+  {
+    "slug": "liverpool",
+    "name": "Liverpool",
+    "country": "United Kingdom",
+    "timeZone": "Europe/London",
+    "summary": "Greenwich Mean Time Mersey estuary maritime, music, and port city in England."
+  },
+  {
+    "slug": "bristol",
+    "name": "Bristol",
+    "country": "United Kingdom",
+    "timeZone": "Europe/London",
+    "summary": "Greenwich Mean Time southwestern English aerospace, media, and port hub."
+  },
+  {
+    "slug": "newcastle-uk",
+    "name": "Newcastle upon Tyne",
+    "country": "United Kingdom",
+    "timeZone": "Europe/London",
+    "summary": "Greenwich Mean Time northeastern English Tyne estuary city."
+  },
+  {
+    "slug": "sheffield",
+    "name": "Sheffield",
+    "country": "United Kingdom",
+    "timeZone": "Europe/London",
+    "summary": "Greenwich Mean Time South Yorkshire manufacturing and university city in England."
+  },
+  {
+    "slug": "cardiff",
+    "name": "Cardiff",
+    "country": "United Kingdom",
+    "timeZone": "Europe/London",
+    "summary": "Greenwich Mean Time capital city of Wales on the Bristol Channel."
+  },
+  {
+    "slug": "columbus",
+    "name": "Columbus",
+    "country": "United States",
+    "timeZone": "America/New_York",
+    "summary": "Eastern Time Ohio capital and Midwest retail, university, and logistics center."
+  },
+  {
+    "slug": "cleveland",
+    "name": "Cleveland",
+    "country": "United States",
+    "timeZone": "America/New_York",
+    "summary": "Eastern Time Lake Erie port city and Midwest healthcare and industrial hub."
+  },
+  {
+    "slug": "cincinnati",
+    "name": "Cincinnati",
+    "country": "United States",
+    "timeZone": "America/New_York",
+    "summary": "Eastern Time Ohio River city along the Ohio-Kentucky border."
+  },
+  {
+    "slug": "pittsburgh",
+    "name": "Pittsburgh",
+    "country": "United States",
+    "timeZone": "America/New_York",
+    "summary": "Eastern Time western Pennsylvania city at the confluence of three rivers."
+  },
+  {
+    "slug": "indianapolis",
+    "name": "Indianapolis",
+    "country": "United States",
+    "timeZone": "America/Indiana/Indianapolis",
+    "summary": "Eastern Time Indiana capital and Crossroads of America transport hub."
+  },
+  {
+    "slug": "milwaukee",
+    "name": "Milwaukee",
+    "country": "United States",
+    "timeZone": "America/Chicago",
+    "summary": "Central Time Lake Michigan port and manufacturing city in Wisconsin."
+  },
+  {
+    "slug": "omaha",
+    "name": "Omaha",
+    "country": "United States",
+    "timeZone": "America/Chicago",
+    "summary": "Central Time Missouri River commercial, finance, and rail city in Nebraska."
+  },
+  {
+    "slug": "oklahoma-city",
+    "name": "Oklahoma City",
+    "country": "United States",
+    "timeZone": "America/Chicago",
+    "summary": "Central Time Oklahoma capital and Plains energy and aviation center."
+  },
+  {
+    "slug": "tulsa",
+    "name": "Tulsa",
+    "country": "United States",
+    "timeZone": "America/Chicago",
+    "summary": "Central Time northeastern Oklahoma energy, pipeline, and aerospace city."
+  },
+  {
+    "slug": "memphis",
+    "name": "Memphis",
+    "country": "United States",
+    "timeZone": "America/Chicago",
+    "summary": "Central Time Mississippi River logistics, freight, and music city in Tennessee."
+  },
+  {
+    "slug": "louisville",
+    "name": "Louisville",
+    "country": "United States",
+    "timeZone": "America/New_York",
+    "summary": "Eastern Time Ohio River city in Kentucky known for logistics and thoroughbred racing."
+  },
+  {
+    "slug": "raleigh",
+    "name": "Raleigh",
+    "country": "United States",
+    "timeZone": "America/New_York",
+    "summary": "Eastern Time North Carolina capital and Research Triangle tech/university hub."
+  },
+  {
+    "slug": "richmond-va",
+    "name": "Richmond",
+    "country": "United States",
+    "timeZone": "America/New_York",
+    "summary": "Eastern Time Virginia capital along the James River."
+  },
+  {
+    "slug": "jacksonville",
+    "name": "Jacksonville",
+    "country": "United States",
+    "timeZone": "America/New_York",
+    "summary": "Eastern Time St. Johns River port and largest city by area in Florida."
+  },
+  {
+    "slug": "birmingham-al",
+    "name": "Birmingham",
+    "country": "United States",
+    "timeZone": "America/Chicago",
+    "summary": "Central Time north-central Alabama banking, medical, and industrial city."
+  },
+  {
+    "slug": "albuquerque",
+    "name": "Albuquerque",
+    "country": "United States",
+    "timeZone": "America/Denver",
+    "summary": "Mountain Time high-desert city in central New Mexico."
+  },
+  {
+    "slug": "tucson",
+    "name": "Tucson",
+    "country": "United States",
+    "timeZone": "America/Phoenix",
+    "summary": "Mountain Standard Time southern Arizona university and desert city."
+  },
+  {
+    "slug": "el-paso",
+    "name": "El Paso",
+    "country": "United States",
+    "timeZone": "America/Denver",
+    "summary": "Mountain Time West Texas border city along the Rio Grande."
+  },
+  {
+    "slug": "sacramento",
+    "name": "Sacramento",
+    "country": "United States",
+    "timeZone": "America/Los_Angeles",
+    "summary": "Pacific Time California capital at the confluence of the Sacramento and American rivers."
+  },
+  {
+    "slug": "san-diego",
+    "name": "San Diego",
+    "country": "United States",
+    "timeZone": "America/Los_Angeles",
+    "summary": "Pacific Time Southern California coastal, naval, and biotech city."
+  },
+  {
+    "slug": "san-jose-ca",
+    "name": "San Jose",
+    "country": "United States",
+    "timeZone": "America/Los_Angeles",
+    "summary": "Pacific Time South Bay anchor city in the heart of Silicon Valley."
+  },
+  {
+    "slug": "anchorage",
+    "name": "Anchorage",
+    "country": "United States",
+    "timeZone": "America/Anchorage",
+    "summary": "Alaska Time largest city in Alaska and major transpacific cargo stopover."
+  },
+  {
+    "slug": "quezon-city",
+    "name": "Quezon City",
+    "country": "Philippines",
+    "timeZone": "Asia/Manila",
+    "summary": "Philippine Time most populous city in Metro Manila and Luzon."
+  },
+  {
+    "slug": "davao-city",
+    "name": "Davao City",
+    "country": "Philippines",
+    "timeZone": "Asia/Manila",
+    "summary": "Philippine Time southern Mindanao commercial and agricultural city."
+  },
+  {
+    "slug": "bandung",
+    "name": "Bandung",
+    "country": "Indonesia",
+    "timeZone": "Asia/Jakarta",
+    "summary": "Western Indonesia Time West Java highland university and creative city."
+  },
+  {
+    "slug": "medan",
+    "name": "Medan",
+    "country": "Indonesia",
+    "timeZone": "Asia/Jakarta",
+    "summary": "Western Indonesia Time northern Sumatra trade and commercial city."
+  },
+  {
+    "slug": "johor-bahru",
+    "name": "Johor Bahru",
+    "country": "Malaysia",
+    "timeZone": "Asia/Kuala_Lumpur",
+    "summary": "Malaysia Time southern Malaysian border city across the causeway from Singapore."
+  },
+  {
+    "slug": "da-nang",
+    "name": "Da Nang",
+    "country": "Vietnam",
+    "timeZone": "Asia/Ho_Chi_Minh",
+    "summary": "Indochina Time central Vietnamese coastal port and tourism city."
+  },
+  {
+    "slug": "phnom-penh",
+    "name": "Phnom Penh",
+    "country": "Cambodia",
+    "timeZone": "Asia/Phnom_Penh",
+    "summary": "Indochina Time Cambodian capital along the Mekong and Tonlé Sap rivers."
+  },
+  {
+    "slug": "vientiane",
+    "name": "Vientiane",
+    "country": "Laos",
+    "timeZone": "Asia/Vientiane",
+    "summary": "Indochina Time capital of Laos along the Mekong River."
+  },
+  {
+    "slug": "yangon",
+    "name": "Yangon",
+    "country": "Myanmar",
+    "timeZone": "Asia/Yangon",
+    "summary": "Myanmar Time former capital and largest commercial city of Myanmar."
+  },
+  {
+    "slug": "ulaanbaatar",
+    "name": "Ulaanbaatar",
+    "country": "Mongolia",
+    "timeZone": "Asia/Ulaanbaatar",
+    "summary": "Ulaanbaatar Time Mongolian capital in the Tuul River valley."
+  },
+  {
+    "slug": "nagoya",
+    "name": "Nagoya",
+    "country": "Japan",
+    "timeZone": "Asia/Tokyo",
+    "summary": "Japan Standard Time Chūbu industrial, automotive, and rail hub in central Japan."
+  },
+  {
+    "slug": "yokohama",
+    "name": "Yokohama",
+    "country": "Japan",
+    "timeZone": "Asia/Tokyo",
+    "summary": "Japan Standard Time Tokyo Bay port city and second-most populous city in Japan."
+  },
+  {
+    "slug": "kobe",
+    "name": "Kobe",
+    "country": "Japan",
+    "timeZone": "Asia/Tokyo",
+    "summary": "Japan Standard Time Hyōgo port city in the Kansai region of Japan."
+  },
+  {
+    "slug": "incheon",
+    "name": "Incheon",
+    "country": "South Korea",
+    "timeZone": "Asia/Seoul",
+    "summary": "Korea Standard Time Yellow Sea port and international airport gateway near Seoul."
+  },
+  {
+    "slug": "daegu",
+    "name": "Daegu",
+    "country": "South Korea",
+    "timeZone": "Asia/Seoul",
+    "summary": "Korea Standard Time southeastern South Korean basin city."
+  },
+  {
+    "slug": "kaohsiung",
+    "name": "Kaohsiung",
+    "country": "Taiwan",
+    "timeZone": "Asia/Taipei",
+    "summary": "Taipei Standard Time southern Taiwanese harbour and industrial city."
+  },
+  {
+    "slug": "taichung",
+    "name": "Taichung",
+    "country": "Taiwan",
+    "timeZone": "Asia/Taipei",
+    "summary": "Taipei Standard Time central Taiwanese commercial and university city."
+  },
+  {
+    "slug": "hangzhou",
+    "name": "Hangzhou",
+    "country": "China",
+    "timeZone": "Asia/Shanghai",
+    "summary": "China Standard Time Zhejiang capital and eastern Chinese e-commerce and tech hub."
+  },
+  {
+    "slug": "nanjing",
+    "name": "Nanjing",
+    "country": "China",
+    "timeZone": "Asia/Shanghai",
+    "summary": "China Standard Time Jiangsu capital along the lower Yangtze River."
+  },
+  {
+    "slug": "wuhan",
+    "name": "Wuhan",
+    "country": "China",
+    "timeZone": "Asia/Shanghai",
+    "summary": "China Standard Time central Chinese transport hub at the Yangtze and Han rivers."
+  },
+  {
+    "slug": "xian",
+    "name": "Xi'an",
+    "country": "China",
+    "timeZone": "Asia/Shanghai",
+    "summary": "China Standard Time Shaanxi capital and historic Silk Road gateway."
+  },
+  {
+    "slug": "qingdao",
+    "name": "Qingdao",
+    "country": "China",
+    "timeZone": "Asia/Shanghai",
+    "summary": "China Standard Time Shandong coastal port and brewing city."
+  },
+  {
+    "slug": "gold-coast",
+    "name": "Gold Coast",
+    "country": "Australia",
+    "timeZone": "Australia/Brisbane",
+    "summary": "Australian Eastern Standard Time coastal tourism city south of Brisbane."
+  },
+  {
+    "slug": "canberra",
+    "name": "Canberra",
+    "country": "Australia",
+    "timeZone": "Australia/Sydney",
+    "summary": "Australian Eastern Time planned national capital of Australia."
+  },
+  {
+    "slug": "christchurch",
+    "name": "Christchurch",
+    "country": "New Zealand",
+    "timeZone": "Pacific/Auckland",
+    "summary": "New Zealand Time largest city on New Zealand's South Island."
+  },
+  {
+    "slug": "hamilton-nz",
+    "name": "Hamilton",
+    "country": "New Zealand",
+    "timeZone": "Pacific/Auckland",
+    "summary": "New Zealand Time Waikato River city on New Zealand's North Island."
   }
 ]
