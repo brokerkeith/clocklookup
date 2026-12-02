@@ -1,0 +1,709 @@
+[
+  {
+    "slug": "surabaya",
+    "name": "Surabaya",
+    "country": "Indonesia",
+    "timeZone": "Asia/Jakarta",
+    "summary": "Western Indonesia Time East Java port and second-largest city in Indonesia."
+  },
+  {
+    "slug": "makassar",
+    "name": "Makassar",
+    "country": "Indonesia",
+    "timeZone": "Asia/Makassar",
+    "summary": "Central Indonesia Time Sulawesi port and eastern Indonesian trade hub."
+  },
+  {
+    "slug": "denpasar",
+    "name": "Denpasar",
+    "country": "Indonesia",
+    "timeZone": "Asia/Makassar",
+    "summary": "Central Indonesia Time Bali capital and southern island tourism hub."
+  },
+  {
+    "slug": "balikpapan",
+    "name": "Balikpapan",
+    "country": "Indonesia",
+    "timeZone": "Asia/Makassar",
+    "summary": "Central Indonesia Time East Kalimantan coastal port and energy city."
+  },
+  {
+    "slug": "jayapura",
+    "name": "Jayapura",
+    "country": "Indonesia",
+    "timeZone": "Asia/Jayapura",
+    "summary": "Eastern Indonesia Time Papua capital on Humboldt Bay in western New Guinea."
+  },
+  {
+    "slug": "cebu-city",
+    "name": "Cebu City",
+    "country": "Philippines",
+    "timeZone": "Asia/Manila",
+    "summary": "Philippine Time Visayas port, commercial, and aviation hub in the Philippines."
+  },
+  {
+    "slug": "iloilo-city",
+    "name": "Iloilo City",
+    "country": "Philippines",
+    "timeZone": "Asia/Manila",
+    "summary": "Philippine Time Panay Island port and western Visayas commercial city."
+  },
+  {
+    "slug": "penang-george-town",
+    "name": "George Town",
+    "country": "Malaysia",
+    "timeZone": "Asia/Kuala_Lumpur",
+    "summary": "Malaysia Time Penang Island capital and northern Malaysian heritage/tech city."
+  },
+  {
+    "slug": "kota-kinabalu",
+    "name": "Kota Kinabalu",
+    "country": "Malaysia",
+    "timeZone": "Asia/Kuala_Lumpur",
+    "summary": "Malaysia Time Sabah capital on the northwestern coast of Borneo."
+  },
+  {
+    "slug": "kuching",
+    "name": "Kuching",
+    "country": "Malaysia",
+    "timeZone": "Asia/Kuala_Lumpur",
+    "summary": "Malaysia Time Sarawak capital along the Sarawak River in western Borneo."
+  },
+  {
+    "slug": "chiang-mai",
+    "name": "Chiang Mai",
+    "country": "Thailand",
+    "timeZone": "Asia/Bangkok",
+    "summary": "Indochina Time northern Thai mountain city and cultural/digital hub."
+  },
+  {
+    "slug": "phuket",
+    "name": "Phuket",
+    "country": "Thailand",
+    "timeZone": "Asia/Bangkok",
+    "summary": "Indochina Time Andaman Sea island resort and aviation hub in southern Thailand."
+  },
+  {
+    "slug": "pattaya",
+    "name": "Pattaya",
+    "country": "Thailand",
+    "timeZone": "Asia/Bangkok",
+    "summary": "Indochina Time Gulf of Thailand coastal city southeast of Bangkok."
+  },
+  {
+    "slug": "hai-phong",
+    "name": "Hai Phong",
+    "country": "Vietnam",
+    "timeZone": "Asia/Ho_Chi_Minh",
+    "summary": "Indochina Time northern Vietnamese Red River Delta port city."
+  },
+  {
+    "slug": "can-tho",
+    "name": "Can Tho",
+    "country": "Vietnam",
+    "timeZone": "Asia/Ho_Chi_Minh",
+    "summary": "Indochina Time largest city in the Mekong Delta of southern Vietnam."
+  },
+  {
+    "slug": "mandalay",
+    "name": "Mandalay",
+    "country": "Myanmar",
+    "timeZone": "Asia/Yangon",
+    "summary": "Myanmar Time upper Myanmar commercial and cultural city along the Ayeyarwady River."
+  },
+  {
+    "slug": "sapporo",
+    "name": "Sapporo",
+    "country": "Japan",
+    "timeZone": "Asia/Tokyo",
+    "summary": "Japan Standard Time Hokkaido capital and northern Japanese metropolitan hub."
+  },
+  {
+    "slug": "sendai",
+    "name": "Sendai",
+    "country": "Japan",
+    "timeZone": "Asia/Tokyo",
+    "summary": "Japan Standard Time Miyagi capital and largest city in Tohoku, northern Japan."
+  },
+  {
+    "slug": "hiroshima",
+    "name": "Hiroshima",
+    "country": "Japan",
+    "timeZone": "Asia/Tokyo",
+    "summary": "Japan Standard Time Seto Inland Sea city in western Honshu, Japan."
+  },
+  {
+    "slug": "fukuoka",
+    "name": "Fukuoka",
+    "country": "Japan",
+    "timeZone": "Asia/Tokyo",
+    "summary": "Japan Standard Time Kyushu port and commercial hub in southern Japan."
+  },
+  {
+    "slug": "busan-haeundae",
+    "name": "Gwangju",
+    "country": "South Korea",
+    "timeZone": "Asia/Seoul",
+    "summary": "Korea Standard Time southwestern South Korean city in Jeollanam-do."
+  },
+  {
+    "slug": "daejeon",
+    "name": "Daejeon",
+    "country": "South Korea",
+    "timeZone": "Asia/Seoul",
+    "summary": "Korea Standard Time central South Korean science, rail, and administrative hub."
+  },
+  {
+    "slug": "suwon",
+    "name": "Suwon",
+    "country": "South Korea",
+    "timeZone": "Asia/Seoul",
+    "summary": "Korea Standard Time Gyeonggi Province capital south of Seoul."
+  },
+  {
+    "slug": "tainan",
+    "name": "Tainan",
+    "country": "Taiwan",
+    "timeZone": "Asia/Taipei",
+    "summary": "Taipei Standard Time historic southwestern Taiwanese port and cultural city."
+  },
+  {
+    "slug": "suzhou",
+    "name": "Suzhou",
+    "country": "China",
+    "timeZone": "Asia/Shanghai",
+    "summary": "China Standard Time Jiangsu canal city and manufacturing/tech hub west of Shanghai."
+  },
+  {
+    "slug": "chongqing",
+    "name": "Chongqing",
+    "country": "China",
+    "timeZone": "Asia/Shanghai",
+    "summary": "China Standard Time southwestern Chinese municipality at the Yangtze and Jialing rivers."
+  },
+  {
+    "slug": "harbin",
+    "name": "Harbin",
+    "country": "China",
+    "timeZone": "Asia/Shanghai",
+    "summary": "China Standard Time Heilongjiang capital in northeastern China."
+  },
+  {
+    "slug": "dalian",
+    "name": "Dalian",
+    "country": "China",
+    "timeZone": "Asia/Shanghai",
+    "summary": "China Standard Time Liaodong Peninsula port city in northeastern China."
+  },
+  {
+    "slug": "xiamen",
+    "name": "Xiamen",
+    "country": "China",
+    "timeZone": "Asia/Shanghai",
+    "summary": "China Standard Time Fujian coastal port and island city on the Taiwan Strait."
+  },
+  {
+    "slug": "kunming",
+    "name": "Kunming",
+    "country": "China",
+    "timeZone": "Asia/Shanghai",
+    "summary": "China Standard Time Yunnan capital on the Yunnan-Guizhou Plateau."
+  },
+  {
+    "slug": "urumsi",
+    "name": "Ürümqi",
+    "country": "China",
+    "timeZone": "Asia/Shanghai",
+    "summary": "China Standard Time Xinjiang capital in northwestern inland China."
+  },
+  {
+    "slug": "almaty",
+    "name": "Almaty",
+    "country": "Kazakhstan",
+    "timeZone": "Asia/Almaty",
+    "summary": "Kazakhstan Time largest city and commercial/financial center of Kazakhstan."
+  },
+  {
+    "slug": "astana",
+    "name": "Astana",
+    "country": "Kazakhstan",
+    "timeZone": "Asia/Almaty",
+    "summary": "Kazakhstan Time capital city of Kazakhstan along the Ishim River."
+  },
+  {
+    "slug": "tashkent",
+    "name": "Tashkent",
+    "country": "Uzbekistan",
+    "timeZone": "Asia/Tashkent",
+    "summary": "Uzbekistan Time capital and largest city of Uzbekistan in Central Asia."
+  },
+  {
+    "slug": "bishkek",
+    "name": "Bishkek",
+    "country": "Kyrgyzstan",
+    "timeZone": "Asia/Bishkek",
+    "summary": "Kyrgyzstan Time capital of Kyrgyzstan along the northern Tian Shan foothills."
+  },
+  {
+    "slug": "dushanbe",
+    "name": "Dushanbe",
+    "country": "Tajikistan",
+    "timeZone": "Asia/Dushanbe",
+    "summary": "Tajikistan Time capital of Tajikistan in the Hissar Valley."
+  },
+  {
+    "slug": "tbilisi",
+    "name": "Tbilisi",
+    "country": "Georgia",
+    "timeZone": "Asia/Tbilisi",
+    "summary": "Georgia Time capital of Georgia along the Kura River in the Caucasus."
+  },
+  {
+    "slug": "yerevan",
+    "name": "Yerevan",
+    "country": "Armenia",
+    "timeZone": "Asia/Yerevan",
+    "summary": "Armenia Time capital of Armenia on the Ararat plain."
+  },
+  {
+    "slug": "baku",
+    "name": "Baku",
+    "country": "Azerbaijan",
+    "timeZone": "Asia/Baku",
+    "summary": "Azerbaijan Time Caspian Sea capital of Azerbaijan on the Absheron Peninsula."
+  },
+  {
+    "slug": "amman",
+    "name": "Amman",
+    "country": "Jordan",
+    "timeZone": "Asia/Amman",
+    "summary": "Arabia Standard Time capital of Jordan on a hilly plateau in the Levant."
+  },
+  {
+    "slug": "beirut",
+    "name": "Beirut",
+    "country": "Lebanon",
+    "timeZone": "Asia/Beirut",
+    "summary": "Eastern European Time Mediterranean capital of Lebanon."
+  },
+  {
+    "slug": "muscat",
+    "name": "Muscat",
+    "country": "Oman",
+    "timeZone": "Asia/Muscat",
+    "summary": "Gulf Standard Time capital of Oman along the Gulf of Oman."
+  },
+  {
+    "slug": "kuwait-city",
+    "name": "Kuwait City",
+    "country": "Kuwait",
+    "timeZone": "Asia/Kuwait",
+    "summary": "Arabia Standard Time capital of Kuwait on the south shore of Kuwait Bay."
+  },
+  {
+    "slug": "manama",
+    "name": "Manama",
+    "country": "Bahrain",
+    "timeZone": "Asia/Bahrain",
+    "summary": "Arabia Standard Time capital of Bahrain on the northeastern coast of Bahrain Island."
+  },
+  {
+    "slug": "baghdad",
+    "name": "Baghdad",
+    "country": "Iraq",
+    "timeZone": "Asia/Baghdad",
+    "summary": "Arabia Standard Time capital of Iraq along the Tigris River."
+  },
+  {
+    "slug": "tehran",
+    "name": "Tehran",
+    "country": "Iran",
+    "timeZone": "Asia/Tehran",
+    "summary": "Iran Standard Time capital of Iran below the Alborz Mountains."
+  },
+  {
+    "slug": "colombo",
+    "name": "Colombo",
+    "country": "Sri Lanka",
+    "timeZone": "Asia/Colombo",
+    "summary": "India Standard Time commercial capital and main port of Sri Lanka."
+  },
+  {
+    "slug": "male",
+    "name": "Malé",
+    "country": "Maldives",
+    "timeZone": "Indian/Maldives",
+    "summary": "Maldives Time capital city of the Maldives in the north Malé Atoll."
+  },
+  {
+    "slug": "thimphu",
+    "name": "Thimphu",
+    "country": "Bhutan",
+    "timeZone": "Asia/Thimphu",
+    "summary": "Bhutan Time capital of Bhutan in the western Himalayan valley."
+  },
+  {
+    "slug": "surat",
+    "name": "Surat",
+    "country": "India",
+    "timeZone": "Asia/Kolkata",
+    "summary": "India Standard Time Gujarat port and diamond/textile hub in western India."
+  },
+  {
+    "slug": "nagpur",
+    "name": "Nagpur",
+    "country": "India",
+    "timeZone": "Asia/Kolkata",
+    "summary": "India Standard Time central Indian logistics and commercial city in Maharashtra."
+  },
+  {
+    "slug": "indore",
+    "name": "Indore",
+    "country": "India",
+    "timeZone": "Asia/Kolkata",
+    "summary": "India Standard Time largest city in Madhya Pradesh, central India."
+  },
+  {
+    "slug": "bhopal",
+    "name": "Bhopal",
+    "country": "India",
+    "timeZone": "Asia/Kolkata",
+    "summary": "India Standard Time Madhya Pradesh capital city in central India."
+  },
+  {
+    "slug": "coimbatore",
+    "name": "Coimbatore",
+    "country": "India",
+    "timeZone": "Asia/Kolkata",
+    "summary": "India Standard Time Tamil Nadu industrial and textile hub in southern India."
+  },
+  {
+    "slug": "visakhapatnam",
+    "name": "Visakhapatnam",
+    "country": "India",
+    "timeZone": "Asia/Kolkata",
+    "summary": "India Standard Time Bay of Bengal port city in Andhra Pradesh, India."
+  },
+  {
+    "slug": "patna",
+    "name": "Patna",
+    "country": "India",
+    "timeZone": "Asia/Kolkata",
+    "summary": "India Standard Time Bihar capital along the southern bank of the Ganges."
+  },
+  {
+    "slug": "bhubaneswar",
+    "name": "Bhubaneswar",
+    "country": "India",
+    "timeZone": "Asia/Kolkata",
+    "summary": "India Standard Time Odisha capital in eastern India."
+  },
+  {
+    "slug": "guwahati",
+    "name": "Guwahati",
+    "country": "India",
+    "timeZone": "Asia/Kolkata",
+    "summary": "India Standard Time Brahmaputra River gateway city in Assam, northeastern India."
+  },
+  {
+    "slug": "lahore-cantt",
+    "name": "Faisalabad",
+    "country": "Pakistan",
+    "timeZone": "Asia/Karachi",
+    "summary": "Pakistan Standard Time Punjab textile and industrial city in eastern Pakistan."
+  },
+  {
+    "slug": "rawalpindi",
+    "name": "Rawalpindi",
+    "country": "Pakistan",
+    "timeZone": "Asia/Karachi",
+    "summary": "Pakistan Standard Time northern Punjab city adjacent to Islamabad."
+  },
+  {
+    "slug": "kabul",
+    "name": "Kabul",
+    "country": "Afghanistan",
+    "timeZone": "Asia/Kabul",
+    "summary": "Afghanistan Time capital of Afghanistan in a high valley near the Hindu Kush."
+  },
+  {
+    "slug": "halifax",
+    "name": "Halifax",
+    "country": "Canada",
+    "timeZone": "America/Halifax",
+    "summary": "Atlantic Time Nova Scotia capital and major Atlantic Canadian seaport."
+  },
+  {
+    "slug": "st-johns",
+    "name": "St. John's",
+    "country": "Canada",
+    "timeZone": "America/St_Johns",
+    "summary": "Newfoundland Time Newfoundland and Labrador capital on the Avalon Peninsula."
+  },
+  {
+    "slug": "winnipeg",
+    "name": "Winnipeg",
+    "country": "Canada",
+    "timeZone": "America/Winnipeg",
+    "summary": "Central Time Manitoba capital and prairie rail/logistics hub in central Canada."
+  },
+  {
+    "slug": "quebec-city",
+    "name": "Quebec City",
+    "country": "Canada",
+    "timeZone": "America/Toronto",
+    "summary": "Eastern Time Quebec capital along the St. Lawrence River."
+  },
+  {
+    "slug": "hamilton-on",
+    "name": "Hamilton",
+    "country": "Canada",
+    "timeZone": "America/Toronto",
+    "summary": "Eastern Time Ontario harbour and industrial city at the western tip of Lake Ontario."
+  },
+  {
+    "slug": "kitchener",
+    "name": "Kitchener",
+    "country": "Canada",
+    "timeZone": "America/Toronto",
+    "summary": "Eastern Time southern Ontario tech and manufacturing city in Waterloo Region."
+  },
+  {
+    "slug": "london-on",
+    "name": "London",
+    "country": "Canada",
+    "timeZone": "America/Toronto",
+    "summary": "Eastern Time southwestern Ontario regional hub along the Thames River."
+  },
+  {
+    "slug": "victoria-bc",
+    "name": "Victoria",
+    "country": "Canada",
+    "timeZone": "America/Vancouver",
+    "summary": "Pacific Time British Columbia capital on the southern tip of Vancouver Island."
+  },
+  {
+    "slug": "saskatoon",
+    "name": "Saskatoon",
+    "country": "Canada",
+    "timeZone": "America/Regina",
+    "summary": "Central Standard Time Saskatchewan city along the South Saskatchewan River."
+  },
+  {
+    "slug": "regina",
+    "name": "Regina",
+    "country": "Canada",
+    "timeZone": "America/Regina",
+    "summary": "Central Standard Time Saskatchewan capital on the Canadian Prairies."
+  },
+  {
+    "slug": "salt-lake-city",
+    "name": "Salt Lake City",
+    "country": "United States",
+    "timeZone": "America/Denver",
+    "summary": "Mountain Time Utah capital and Wasatch Front hub in the western United States."
+  },
+  {
+    "slug": "boise",
+    "name": "Boise",
+    "country": "United States",
+    "timeZone": "America/Boise",
+    "summary": "Mountain Time Idaho capital along the Boise River in the Treasure Valley."
+  },
+  {
+    "slug": "honolulu",
+    "name": "Honolulu",
+    "country": "United States",
+    "timeZone": "Pacific/Honolulu",
+    "summary": "Hawaii-Aleutian Standard Time Hawaii capital on the south shore of Oʻahu."
+  },
+  {
+    "slug": "new-orleans",
+    "name": "New Orleans",
+    "country": "United States",
+    "timeZone": "America/Chicago",
+    "summary": "Central Time Louisiana port city near the Mississippi River delta and Gulf Coast."
+  },
+  {
+    "slug": "kansas-city-mo",
+    "name": "Kansas City",
+    "country": "United States",
+    "timeZone": "America/Chicago",
+    "summary": "Central Time Missouri River commercial and rail hub on the Kansas-Missouri border."
+  },
+  {
+    "slug": "st-louis",
+    "name": "St. Louis",
+    "country": "United States",
+    "timeZone": "America/Chicago",
+    "summary": "Central Time eastern Missouri city along the Mississippi River."
+  },
+  {
+    "slug": "minneapolis-st-paul",
+    "name": "Saint Paul",
+    "country": "United States",
+    "timeZone": "America/Chicago",
+    "summary": "Central Time Minnesota capital in the Twin Cities along the Mississippi River."
+  },
+  {
+    "slug": "des-moines",
+    "name": "Des Moines",
+    "country": "United States",
+    "timeZone": "America/Chicago",
+    "summary": "Central Time Iowa capital and Midwest insurance/financial center."
+  },
+  {
+    "slug": "little-rock",
+    "name": "Little Rock",
+    "country": "United States",
+    "timeZone": "America/Chicago",
+    "summary": "Central Time Arkansas capital along the Arkansas River."
+  },
+  {
+    "slug": "baton-rouge",
+    "name": "Baton Rouge",
+    "country": "United States",
+    "timeZone": "America/Chicago",
+    "summary": "Central Time Louisiana capital along the lower Mississippi River."
+  },
+  {
+    "slug": "charleston-sc",
+    "name": "Charleston",
+    "country": "United States",
+    "timeZone": "America/New_York",
+    "summary": "Eastern Time South Carolina Atlantic port and historic coastal city."
+  },
+  {
+    "slug": "savannah",
+    "name": "Savannah",
+    "country": "United States",
+    "timeZone": "America/New_York",
+    "summary": "Eastern Time Georgia port city near the mouth of the Savannah River."
+  },
+  {
+    "slug": "tampa",
+    "name": "Tampa",
+    "country": "United States",
+    "timeZone": "America/New_York",
+    "summary": "Eastern Time Florida Gulf Coast port and commercial hub on Tampa Bay."
+  },
+  {
+    "slug": "orlando",
+    "name": "Orlando",
+    "country": "United States",
+    "timeZone": "America/New_York",
+    "summary": "Eastern Time central Florida travel, convention, and hospitality hub."
+  },
+  {
+    "slug": "portland-me",
+    "name": "Portland",
+    "country": "United States",
+    "timeZone": "America/New_York",
+    "summary": "Eastern Time Casco Bay coastal city and largest municipality in Maine."
+  },
+  {
+    "slug": "burlington-vt",
+    "name": "Burlington",
+    "country": "United States",
+    "timeZone": "America/New_York",
+    "summary": "Eastern Time Lake Champlain city in northwestern Vermont."
+  },
+  {
+    "slug": "providence",
+    "name": "Providence",
+    "country": "United States",
+    "timeZone": "America/New_York",
+    "summary": "Eastern Time Rhode Island capital at the head of Narragansett Bay."
+  },
+  {
+    "slug": "hartford",
+    "name": "Hartford",
+    "country": "United States",
+    "timeZone": "America/New_York",
+    "summary": "Eastern Time Connecticut capital along the Connecticut River."
+  },
+  {
+    "slug": "buffalo",
+    "name": "Buffalo",
+    "country": "United States",
+    "timeZone": "America/New_York",
+    "summary": "Eastern Time western New York city at the eastern end of Lake Erie."
+  },
+  {
+    "slug": "rochester-ny",
+    "name": "Rochester",
+    "country": "United States",
+    "timeZone": "America/New_York",
+    "summary": "Eastern Time Lake Ontario and Genesee River city in western New York."
+  },
+  {
+    "slug": "guadalajara",
+    "name": "Guadalajara",
+    "country": "Mexico",
+    "timeZone": "America/Mexico_City",
+    "summary": "Central Time Jalisco capital and western Mexican tech/cultural hub."
+  },
+  {
+    "slug": "monterrey",
+    "name": "Monterrey",
+    "country": "Mexico",
+    "timeZone": "America/Monterrey",
+    "summary": "Central Time Nuevo León capital and northern Mexican industrial hub."
+  },
+  {
+    "slug": "tijuana",
+    "name": "Tijuana",
+    "country": "Mexico",
+    "timeZone": "America/Tijuana",
+    "summary": "Pacific Time Baja California border city south of San Diego."
+  },
+  {
+    "slug": "merida-mx",
+    "name": "Mérida",
+    "country": "Mexico",
+    "timeZone": "America/Merida",
+    "summary": "Central Time Yucatán capital in southeastern Mexico."
+  },
+  {
+    "slug": "cancun",
+    "name": "Cancún",
+    "country": "Mexico",
+    "timeZone": "America/Cancun",
+    "summary": "Eastern Standard Time Quintana Roo Caribbean resort city in Mexico."
+  },
+  {
+    "slug": "san-jose-cr",
+    "name": "San José",
+    "country": "Costa Rica",
+    "timeZone": "America/Costa_Rica",
+    "summary": "Central Standard Time Costa Rica capital in the Central Valley."
+  },
+  {
+    "slug": "panama-city",
+    "name": "Panama City",
+    "country": "Panama",
+    "timeZone": "America/Panama",
+    "summary": "Eastern Standard Time Panama capital on the Pacific entrance to the Panama Canal."
+  },
+  {
+    "slug": "kingston-jm",
+    "name": "Kingston",
+    "country": "Jamaica",
+    "timeZone": "America/Jamaica",
+    "summary": "Eastern Standard Time capital and largest city of Jamaica on the southeastern coast."
+  },
+  {
+    "slug": "santo-domingo",
+    "name": "Santo Domingo",
+    "country": "Dominican Republic",
+    "timeZone": "America/Santo_Domingo",
+    "summary": "Atlantic Standard Time capital of the Dominican Republic on the Caribbean coast."
+  },
+  {
+    "slug": "san-juan-pr",
+    "name": "San Juan",
+    "country": "Puerto Rico",
+    "timeZone": "America/Puerto_Rico",
+    "summary": "Atlantic Standard Time capital and Atlantic port city of Puerto Rico."
+  }
+]

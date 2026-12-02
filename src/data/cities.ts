@@ -1,6 +1,7 @@
 import batch1 from "./cities-batch-1.json";
 import batch2 from "./cities-batch-2.json";
 import batch3 from "./cities-batch-3.json";
+import batch4 from "./cities-batch-4.json";
 export interface CityInfo {
   slug: string;
   name: string;
@@ -46,5 +47,6 @@ export const allCities: CityInfo[] = [
   ...majorCities,
   ...(batch1 as CityInfo[]),
   ...(batch2 as CityInfo[]),
-  ...(batch3 as CityInfo[])
+  ...(batch3 as CityInfo[]),
+  ...(batch4 as CityInfo[])
 ];
