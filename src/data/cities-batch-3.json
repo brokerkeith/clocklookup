@@ -1,0 +1,702 @@
+[
+  {
+    "slug": "dunedin",
+    "name": "Dunedin",
+    "country": "New Zealand",
+    "timeZone": "Pacific/Auckland",
+    "summary": "New Zealand Time South Island university and Otago Harbour coastal city."
+  },
+  {
+    "slug": "cairns",
+    "name": "Cairns",
+    "country": "Australia",
+    "timeZone": "Australia/Brisbane",
+    "summary": "Australian Eastern Standard Time tropical Far North Queensland tourism gateway."
+  },
+  {
+    "slug": "hobart",
+    "name": "Hobart",
+    "country": "Australia",
+    "timeZone": "Australia/Hobart",
+    "summary": "Australian Eastern Time island capital of Tasmania on the Derwent River."
+  },
+  {
+    "slug": "darwin",
+    "name": "Darwin",
+    "country": "Australia",
+    "timeZone": "Australia/Darwin",
+    "summary": "Australian Central Standard Time Northern Territory tropical port capital."
+  },
+  {
+    "slug": "nadi",
+    "name": "Nadi",
+    "country": "Fiji",
+    "timeZone": "Pacific/Fiji",
+    "summary": "Fiji Time western Viti Levu international airport and resort hub."
+  },
+  {
+    "slug": "ap-apia",
+    "name": "Apia",
+    "country": "Samoa",
+    "timeZone": "Pacific/Apia",
+    "summary": "West Samoa Time capital and main port of Samoa on Upolu island."
+  },
+  {
+    "slug": "nuku-alofa",
+    "name": "Nukuʻalofa",
+    "country": "Tonga",
+    "timeZone": "Pacific/Tongatapu",
+    "summary": "Tonga Time capital of the Kingdom of Tonga on Tongatapu island."
+  },
+  {
+    "slug": "port-moresby",
+    "name": "Port Moresby",
+    "country": "Papua New Guinea",
+    "timeZone": "Pacific/Port_Moresby",
+    "summary": "Papua New Guinea Time capital on the Gulf of Papua coast."
+  },
+  {
+    "slug": "noumea",
+    "name": "Nouméa",
+    "country": "New Caledonia",
+    "timeZone": "Pacific/Noumea",
+    "summary": "New Caledonia Time capital and South Pacific port on Grande Terre."
+  },
+  {
+    "slug": "papeete",
+    "name": "Papeete",
+    "country": "French Polynesia",
+    "timeZone": "Pacific/Tahiti",
+    "summary": "Tahiti Time capital of French Polynesia on the island of Tahiti."
+  },
+  {
+    "slug": "guam-hagatna",
+    "name": "Hagåtña",
+    "country": "Guam",
+    "timeZone": "Pacific/Guam",
+    "summary": "Chamorro Standard Time capital of Guam in the western Pacific."
+  },
+  {
+    "slug": "saipan",
+    "name": "Saipan",
+    "country": "Northern Mariana Islands",
+    "timeZone": "Pacific/Saipan",
+    "summary": "Chamorro Standard Time largest island and administrative center of the Northern Marianas."
+  },
+  {
+    "slug": "majuro",
+    "name": "Majuro",
+    "country": "Marshall Islands",
+    "timeZone": "Pacific/Majuro",
+    "summary": "Marshall Islands Time capital atoll of the Republic of the Marshall Islands."
+  },
+  {
+    "slug": "palikir",
+    "name": "Palikir",
+    "country": "Micronesia",
+    "timeZone": "Pacific/Pohnpei",
+    "summary": "Pohnpei Time federal capital of the Federated States of Micronesia."
+  },
+  {
+    "slug": "tarawa",
+    "name": "South Tarawa",
+    "country": "Kiribati",
+    "timeZone": "Pacific/Tarawa",
+    "summary": "Gilbert Islands Time urban center and seat of government of Kiribati."
+  },
+  {
+    "slug": "birmingham-uk-midlands",
+    "name": "Coventry",
+    "country": "United Kingdom",
+    "timeZone": "Europe/London",
+    "summary": "Greenwich Mean Time West Midlands city in central England."
+  },
+  {
+    "slug": "nottingham",
+    "name": "Nottingham",
+    "country": "United Kingdom",
+    "timeZone": "Europe/London",
+    "summary": "Greenwich Mean Time East Midlands city along the River Trent in England."
+  },
+  {
+    "slug": "leicester",
+    "name": "Leicester",
+    "country": "United Kingdom",
+    "timeZone": "Europe/London",
+    "summary": "Greenwich Mean Time East Midlands commercial and university city in England."
+  },
+  {
+    "slug": "southampton",
+    "name": "Southampton",
+    "country": "United Kingdom",
+    "timeZone": "Europe/London",
+    "summary": "Greenwich Mean Time south-coast cruise and cargo port in Hampshire, England."
+  },
+  {
+    "slug": "aberdeen",
+    "name": "Aberdeen",
+    "country": "United Kingdom",
+    "timeZone": "Europe/London",
+    "summary": "Greenwich Mean Time northeastern Scottish North Sea port and energy city."
+  },
+  {
+    "slug": "limerick",
+    "name": "Limerick",
+    "country": "Ireland",
+    "timeZone": "Europe/Dublin",
+    "summary": "Greenwich Mean Time Shannon estuary city in mid-western Ireland."
+  },
+  {
+    "slug": "waterford",
+    "name": "Waterford",
+    "country": "Ireland",
+    "timeZone": "Europe/Dublin",
+    "summary": "Greenwich Mean Time southeastern Irish harbour city on the River Suir."
+  },
+  {
+    "slug": "amsterdam-schiphol",
+    "name": "Haarlem",
+    "country": "Netherlands",
+    "timeZone": "Europe/Amsterdam",
+    "summary": "Central European Time North Holland city near Amsterdam along the Spaarne."
+  },
+  {
+    "slug": "groningen",
+    "name": "Groningen",
+    "country": "Netherlands",
+    "timeZone": "Europe/Amsterdam",
+    "summary": "Central European Time northern Dutch university and regional hub."
+  },
+  {
+    "slug": "bruges",
+    "name": "Bruges",
+    "country": "Belgium",
+    "timeZone": "Europe/Brussels",
+    "summary": "Central European Time West Flanders canal city and Belgian tourism hub."
+  },
+  {
+    "slug": "charleroi",
+    "name": "Charleroi",
+    "country": "Belgium",
+    "timeZone": "Europe/Brussels",
+    "summary": "Central European Time Hainaut industrial and low-cost aviation gateway in Belgium."
+  },
+  {
+    "slug": "montpellier",
+    "name": "Montpellier",
+    "country": "France",
+    "timeZone": "Europe/Paris",
+    "summary": "Central European Time southern French Mediterranean university and tech city."
+  },
+  {
+    "slug": "rennes",
+    "name": "Rennes",
+    "country": "France",
+    "timeZone": "Europe/Paris",
+    "summary": "Central European Time Brittany capital in northwestern France."
+  },
+  {
+    "slug": "grenoble",
+    "name": "Grenoble",
+    "country": "France",
+    "timeZone": "Europe/Paris",
+    "summary": "Central European Time French Alps research, physics, and mountain city."
+  },
+  {
+    "slug": "reims",
+    "name": "Reims",
+    "country": "France",
+    "timeZone": "Europe/Paris",
+    "summary": "Central European Time northeastern French city in the Champagne region."
+  },
+  {
+    "slug": "hannover",
+    "name": "Hanover",
+    "country": "Germany",
+    "timeZone": "Europe/Berlin",
+    "summary": "Central European Time Lower Saxony capital and major German trade fair city."
+  },
+  {
+    "slug": "mannheim",
+    "name": "Mannheim",
+    "country": "Germany",
+    "timeZone": "Europe/Berlin",
+    "summary": "Central European Time Rhine-Neckar commercial and rail hub in Germany."
+  },
+  {
+    "slug": "karlsruhe",
+    "name": "Karlsruhe",
+    "country": "Germany",
+    "timeZone": "Europe/Berlin",
+    "summary": "Central European Time southwestern German legal, IT, and research city."
+  },
+  {
+    "slug": "augsburg",
+    "name": "Augsburg",
+    "country": "Germany",
+    "timeZone": "Europe/Berlin",
+    "summary": "Central European Time Bavarian city south of Munich along the Lech River."
+  },
+  {
+    "slug": "linz",
+    "name": "Linz",
+    "country": "Austria",
+    "timeZone": "Europe/Vienna",
+    "summary": "Central European Time Upper Austrian Danube industrial and digital arts city."
+  },
+  {
+    "slug": "lucerne",
+    "name": "Lucerne",
+    "country": "Switzerland",
+    "timeZone": "Europe/Zurich",
+    "summary": "Central European Time central Swiss lakeside city and alpine travel hub."
+  },
+  {
+    "slug": "st-gallen",
+    "name": "St. Gallen",
+    "country": "Switzerland",
+    "timeZone": "Europe/Zurich",
+    "summary": "Central European Time eastern Swiss university and textile/business city."
+  },
+  {
+    "slug": "alicante",
+    "name": "Alicante",
+    "country": "Spain",
+    "timeZone": "Europe/Madrid",
+    "summary": "Central European Time Costa Blanca Mediterranean port and aviation city in Spain."
+  },
+  {
+    "slug": "cordoba-es",
+    "name": "Córdoba",
+    "country": "Spain",
+    "timeZone": "Europe/Madrid",
+    "summary": "Central European Time Guadalquivir River city in Andalusia, southern Spain."
+  },
+  {
+    "slug": "granada",
+    "name": "Granada",
+    "country": "Spain",
+    "timeZone": "Europe/Madrid",
+    "summary": "Central European Time Sierra Nevada foothill city in southern Spain."
+  },
+  {
+    "slug": "vigo",
+    "name": "Vigo",
+    "country": "Spain",
+    "timeZone": "Europe/Madrid",
+    "summary": "Central European Time Atlantic fishing and commercial port in Galicia, Spain."
+  },
+  {
+    "slug": "padua",
+    "name": "Padua",
+    "country": "Italy",
+    "timeZone": "Europe/Rome",
+    "summary": "Central European Time Veneto university and commercial city west of Venice."
+  },
+  {
+    "slug": "trieste",
+    "name": "Trieste",
+    "country": "Italy",
+    "timeZone": "Europe/Rome",
+    "summary": "Central European Time Adriatic port city in northeastern Italy near Slovenia."
+  },
+  {
+    "slug": "catania",
+    "name": "Catania",
+    "country": "Italy",
+    "timeZone": "Europe/Rome",
+    "summary": "Central European Time eastern Sicilian port city below Mount Etna."
+  },
+  {
+    "slug": "bari",
+    "name": "Bari",
+    "country": "Italy",
+    "timeZone": "Europe/Rome",
+    "summary": "Central European Time Apulia Adriatic port and southern Italian hub."
+  },
+  {
+    "slug": "faro",
+    "name": "Faro",
+    "country": "Portugal",
+    "timeZone": "Europe/Lisbon",
+    "summary": "Western European Time Algarve capital and southern Portuguese airport gateway."
+  },
+  {
+    "slug": "funchal",
+    "name": "Funchal",
+    "country": "Portugal",
+    "timeZone": "Atlantic/Madeira",
+    "summary": "Azores/Madeira Time capital of Madeira island in the North Atlantic."
+  },
+  {
+    "slug": "ponta-delgada",
+    "name": "Ponta Delgada",
+    "country": "Portugal",
+    "timeZone": "Atlantic/Azores",
+    "summary": "Azores Time largest city and administrative center of the Azores archipelago."
+  },
+  {
+    "slug": "szczecin",
+    "name": "Szczecin",
+    "country": "Poland",
+    "timeZone": "Europe/Warsaw",
+    "summary": "Central European Time Oder estuary port city in northwestern Poland."
+  },
+  {
+    "slug": "katowice",
+    "name": "Katowice",
+    "country": "Poland",
+    "timeZone": "Europe/Warsaw",
+    "summary": "Central European Time Silesian metropolitan hub in southern Poland."
+  },
+  {
+    "slug": "lublin",
+    "name": "Lublin",
+    "country": "Poland",
+    "timeZone": "Europe/Warsaw",
+    "summary": "Central European Time eastern Polish university and regional center."
+  },
+  {
+    "slug": "uppsala",
+    "name": "Uppsala",
+    "country": "Sweden",
+    "timeZone": "Europe/Stockholm",
+    "summary": "Central European Time Swedish university and historic city north of Stockholm."
+  },
+  {
+    "slug": "stavanger",
+    "name": "Stavanger",
+    "country": "Norway",
+    "timeZone": "Europe/Oslo",
+    "summary": "Central European Time southwestern Norwegian coastal and North Sea energy city."
+  },
+  {
+    "slug": "tromso",
+    "name": "Tromsø",
+    "country": "Norway",
+    "timeZone": "Europe/Oslo",
+    "summary": "Central European Time Arctic Norwegian research and northern lights hub."
+  },
+  {
+    "slug": "odense",
+    "name": "Odense",
+    "country": "Denmark",
+    "timeZone": "Europe/Copenhagen",
+    "summary": "Central European Time Funen island city and third-largest city in Denmark."
+  },
+  {
+    "slug": "oulu",
+    "name": "Oulu",
+    "country": "Finland",
+    "timeZone": "Europe/Helsinki",
+    "summary": "Eastern European Time northern Finnish Gulf of Bothnia tech and university city."
+  },
+  {
+    "slug": "tartu",
+    "name": "Tartu",
+    "country": "Estonia",
+    "timeZone": "Europe/Tallinn",
+    "summary": "Eastern European Time second-largest city in Estonia and historic university center."
+  },
+  {
+    "slug": "kaunas",
+    "name": "Kaunas",
+    "country": "Lithuania",
+    "timeZone": "Europe/Vilnius",
+    "summary": "Eastern European Time central Lithuanian city at the Nemunas and Neris rivers."
+  },
+  {
+    "slug": "cluj-napoca",
+    "name": "Cluj-Napoca",
+    "country": "Romania",
+    "timeZone": "Europe/Bucharest",
+    "summary": "Eastern European Time Transylvanian IT, startup, and university hub in Romania."
+  },
+  {
+    "slug": "timisoara",
+    "name": "Timisoara",
+    "country": "Romania",
+    "timeZone": "Europe/Bucharest",
+    "summary": "Eastern European Time western Romanian commercial and tech city."
+  },
+  {
+    "slug": "constanta",
+    "name": "Constanța",
+    "country": "Romania",
+    "timeZone": "Europe/Bucharest",
+    "summary": "Eastern European Time Black Sea port city in southeastern Romania."
+  },
+  {
+    "slug": "plovdiv",
+    "name": "Plovdiv",
+    "country": "Bulgaria",
+    "timeZone": "Europe/Sofia",
+    "summary": "Eastern European Time Maritsa River city in southern Bulgaria."
+  },
+  {
+    "slug": "varna",
+    "name": "Varna",
+    "country": "Bulgaria",
+    "timeZone": "Europe/Sofia",
+    "summary": "Eastern European Time Bulgarian Black Sea port and summer resort city."
+  },
+  {
+    "slug": "skopje",
+    "name": "Skopje",
+    "country": "North Macedonia",
+    "timeZone": "Europe/Skopje",
+    "summary": "Central European Time capital of North Macedonia along the Vardar River."
+  },
+  {
+    "slug": "tirana",
+    "name": "Tirana",
+    "country": "Albania",
+    "timeZone": "Europe/Tirane",
+    "summary": "Central European Time capital of Albania in central Albania."
+  },
+  {
+    "slug": "sarajevo",
+    "name": "Sarajevo",
+    "country": "Bosnia and Herzegovina",
+    "timeZone": "Europe/Sarajevo",
+    "summary": "Central European Time capital of Bosnia and Herzegovina in the Dinaric Alps."
+  },
+  {
+    "slug": "podgorica",
+    "name": "Podgorica",
+    "country": "Montenegro",
+    "timeZone": "Europe/Podgorica",
+    "summary": "Central European Time capital of Montenegro near Lake Skadar."
+  },
+  {
+    "slug": "valletta",
+    "name": "Valletta",
+    "country": "Malta",
+    "timeZone": "Europe/Malta",
+    "summary": "Central European Time Mediterranean island capital of Malta."
+  },
+  {
+    "slug": "nicosia",
+    "name": "Nicosia",
+    "country": "Cyprus",
+    "timeZone": "Asia/Nicosia",
+    "summary": "Eastern European Time capital city on the island of Cyprus."
+  },
+  {
+    "slug": "limassol",
+    "name": "Limassol",
+    "country": "Cyprus",
+    "timeZone": "Asia/Nicosia",
+    "summary": "Eastern European Time southern coastal port and business city in Cyprus."
+  },
+  {
+    "slug": "alexandria",
+    "name": "Alexandria",
+    "country": "Egypt",
+    "timeZone": "Africa/Cairo",
+    "summary": "Eastern European Time Mediterranean port and second-largest city in Egypt."
+  },
+  {
+    "slug": "giza",
+    "name": "Giza",
+    "country": "Egypt",
+    "timeZone": "Africa/Cairo",
+    "summary": "Eastern European Time Nile-west city in Greater Cairo near the pyramids."
+  },
+  {
+    "slug": "marrakesh",
+    "name": "Marrakesh",
+    "country": "Morocco",
+    "timeZone": "Africa/Casablanca",
+    "summary": "West European Time inland Moroccan cultural and tourism city near the Atlas Mountains."
+  },
+  {
+    "slug": "rabat",
+    "name": "Rabat",
+    "country": "Morocco",
+    "timeZone": "Africa/Casablanca",
+    "summary": "West European Time Atlantic coastal capital of Morocco."
+  },
+  {
+    "slug": "oran",
+    "name": "Oran",
+    "country": "Algeria",
+    "timeZone": "Africa/Algiers",
+    "summary": "Central European Time northwestern Algerian Mediterranean port city."
+  },
+  {
+    "slug": "abuja",
+    "name": "Abuja",
+    "country": "Nigeria",
+    "timeZone": "Africa/Lagos",
+    "summary": "West Africa Time planned federal capital of Nigeria in central Nigeria."
+  },
+  {
+    "slug": "kumasi",
+    "name": "Kumasi",
+    "country": "Ghana",
+    "timeZone": "Africa/Accra",
+    "summary": "Greenwich Mean Time Ashanti Region commercial and cultural hub in Ghana."
+  },
+  {
+    "slug": "mombasa",
+    "name": "Mombasa",
+    "country": "Kenya",
+    "timeZone": "Africa/Nairobi",
+    "summary": "East Africa Time Kenyan Indian Ocean port and coastal tourism city."
+  },
+  {
+    "slug": "arusha",
+    "name": "Arusha",
+    "country": "Tanzania",
+    "timeZone": "Africa/Dar_es_Salaam",
+    "summary": "East Africa Time northern Tanzanian safari and Kilimanjaro gateway city."
+  },
+  {
+    "slug": "lusaka",
+    "name": "Lusaka",
+    "country": "Zambia",
+    "timeZone": "Africa/Lusaka",
+    "summary": "Central Africa Time capital of Zambia on the southern plateau."
+  },
+  {
+    "slug": "harare",
+    "name": "Harare",
+    "country": "Zimbabwe",
+    "timeZone": "Africa/Harare",
+    "summary": "Central Africa Time capital of Zimbabwe in north-central Zimbabwe."
+  },
+  {
+    "slug": "gaborone",
+    "name": "Gaborone",
+    "country": "Botswana",
+    "timeZone": "Africa/Gaborone",
+    "summary": "Central Africa Time capital of Botswana in southern Africa."
+  },
+  {
+    "slug": "windhoek",
+    "name": "Windhoek",
+    "country": "Namibia",
+    "timeZone": "Africa/Windhoek",
+    "summary": "Central Africa Time capital of Namibia in the central highlands."
+  },
+  {
+    "slug": "maputo",
+    "name": "Maputo",
+    "country": "Mozambique",
+    "timeZone": "Africa/Maputo",
+    "summary": "Central Africa Time Indian Ocean port capital of Mozambique."
+  },
+  {
+    "slug": "durban",
+    "name": "Durban",
+    "country": "South Africa",
+    "timeZone": "Africa/Johannesburg",
+    "summary": "South Africa Standard Time KwaZulu-Natal coastal port city in South Africa."
+  },
+  {
+    "slug": "pretoria",
+    "name": "Pretoria",
+    "country": "South Africa",
+    "timeZone": "Africa/Johannesburg",
+    "summary": "South Africa Standard Time administrative capital city in northern South Africa."
+  },
+  {
+    "slug": "antananarivo",
+    "name": "Antananarivo",
+    "country": "Madagascar",
+    "timeZone": "Indian/Antananarivo",
+    "summary": "East Africa Time central highland capital of Madagascar."
+  },
+  {
+    "slug": "port-louis",
+    "name": "Port Louis",
+    "country": "Mauritius",
+    "timeZone": "Indian/Mauritius",
+    "summary": "Mauritius Time Indian Ocean island capital of Mauritius."
+  },
+  {
+    "slug": "sharjah",
+    "name": "Sharjah",
+    "country": "United Arab Emirates",
+    "timeZone": "Asia/Dubai",
+    "summary": "Gulf Standard Time emirate city adjacent to Dubai in the UAE."
+  },
+  {
+    "slug": "jeddah",
+    "name": "Jeddah",
+    "country": "Saudi Arabia",
+    "timeZone": "Asia/Riyadh",
+    "summary": "Arabia Standard Time Red Sea port and pilgrimage gateway in Saudi Arabia."
+  },
+  {
+    "slug": "dammam",
+    "name": "Dammam",
+    "country": "Saudi Arabia",
+    "timeZone": "Asia/Riyadh",
+    "summary": "Arabia Standard Time Eastern Province Persian Gulf port and energy hub."
+  },
+  {
+    "slug": "jerusalem",
+    "name": "Jerusalem",
+    "country": "Israel",
+    "timeZone": "Asia/Jerusalem",
+    "summary": "Israel Standard Time historic city in the Judean Mountains."
+  },
+  {
+    "slug": "haifa",
+    "name": "Haifa",
+    "country": "Israel",
+    "timeZone": "Asia/Jerusalem",
+    "summary": "Israel Standard Time northern Israeli Mediterranean port city on Mount Carmel."
+  },
+  {
+    "slug": "jaipur",
+    "name": "Jaipur",
+    "country": "India",
+    "timeZone": "Asia/Kolkata",
+    "summary": "India Standard Time Rajasthan capital known as the Pink City in northwestern India."
+  },
+  {
+    "slug": "kochi",
+    "name": "Kochi",
+    "country": "India",
+    "timeZone": "Asia/Kolkata",
+    "summary": "India Standard Time Arabian Sea port and commercial city in Kerala, India."
+  },
+  {
+    "slug": "lucknow",
+    "name": "Lucknow",
+    "country": "India",
+    "timeZone": "Asia/Kolkata",
+    "summary": "India Standard Time Uttar Pradesh capital along the Gomti River in northern India."
+  },
+  {
+    "slug": "chandigarh",
+    "name": "Chandigarh",
+    "country": "India",
+    "timeZone": "Asia/Kolkata",
+    "summary": "India Standard Time planned union territory and northern Indian city."
+  },
+  {
+    "slug": "islamabad",
+    "name": "Islamabad",
+    "country": "Pakistan",
+    "timeZone": "Asia/Karachi",
+    "summary": "Pakistan Standard Time federal capital of Pakistan near the Margalla Hills."
+  },
+  {
+    "slug": "chittagong",
+    "name": "Chattogram",
+    "country": "Bangladesh",
+    "timeZone": "Asia/Dhaka",
+    "summary": "Bangladesh Standard Time Bay of Bengal port and second-largest city in Bangladesh."
+  },
+  {
+    "slug": "pokhara",
+    "name": "Pokhara",
+    "country": "Nepal",
+    "timeZone": "Asia/Kathmandu",
+    "summary": "Nepal Time lakeside valley city and Annapurna trekking hub in central Nepal."
+  }
+]
