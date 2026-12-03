@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://clocklookup.com/sitemap-index.xml
