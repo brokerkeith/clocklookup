@@ -1,0 +1,16 @@
+[
+  {
+    "slug": "bridgetown-bb",
+    "name": "Bridgetown",
+    "country": "Barbados",
+    "timeZone": "America/Barbados",
+    "summary": "Atlantic Standard Time capital and main port city of Barbados."
+  },
+  {
+    "slug": "port-of-spain-tt",
+    "name": "Port of Spain",
+    "country": "Trinidad and Tobago",
+    "timeZone": "America/Port_of_Spain",
+    "summary": "Atlantic Standard Time capital city of Trinidad and Tobago."
+  }
+]
