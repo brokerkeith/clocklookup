@@ -292,5 +292,180 @@
     "country": "Canada",
     "timeZone": "America/Vancouver",
     "summary": "Pacific Time coastal seaport and gateway in British Columbia."
+  },
+  {
+    "slug": "brussels-be",
+    "name": "Brussels",
+    "country": "Belgium",
+    "timeZone": "Europe/Brussels",
+    "summary": "Central European Time capital of Belgium and headquarters of the European Union."
+  },
+  {
+    "slug": "copenhagen-dk",
+    "name": "Copenhagen",
+    "country": "Denmark",
+    "timeZone": "Europe/Copenhagen",
+    "summary": "Central European Time coastal capital city of Denmark."
+  },
+  {
+    "slug": "oslo-no",
+    "name": "Oslo",
+    "country": "Norway",
+    "timeZone": "Europe/Oslo",
+    "summary": "Central European Time capital city of Norway at the head of Oslofjord."
+  },
+  {
+    "slug": "helsinki-fi",
+    "name": "Helsinki",
+    "country": "Finland",
+    "timeZone": "Europe/Helsinki",
+    "summary": "Eastern European Time seaside capital city of Finland."
+  },
+  {
+    "slug": "budapest-hu",
+    "name": "Budapest",
+    "country": "Hungary",
+    "timeZone": "Europe/Budapest",
+    "summary": "Central European Time capital city of Hungary along the Danube River."
+  },
+  {
+    "slug": "bucharest-ro",
+    "name": "Bucharest",
+    "country": "Romania",
+    "timeZone": "Europe/Bucharest",
+    "summary": "Eastern European Time capital and commercial center of Romania."
+  },
+  {
+    "slug": "munich-de",
+    "name": "Munich",
+    "country": "Germany",
+    "timeZone": "Europe/Munich",
+    "summary": "Central European Time Bavarian capital and major technology hub in southern Germany."
+  },
+  {
+    "slug": "frankfurt-de",
+    "name": "Frankfurt",
+    "country": "Germany",
+    "timeZone": "Europe/Berlin",
+    "summary": "Central European Time financial center and major European aviation hub."
+  },
+  {
+    "slug": "milan-it",
+    "name": "Milan",
+    "country": "Italy",
+    "timeZone": "Europe/Rome",
+    "summary": "Central European Time financial, fashion, and industrial hub in northern Italy."
+  },
+  {
+    "slug": "barcelona-es",
+    "name": "Barcelona",
+    "country": "Spain",
+    "timeZone": "Europe/Madrid",
+    "summary": "Central European Time Mediterranean port city and capital of Catalonia."
+  },
+  {
+    "slug": "geneva-ch",
+    "name": "Geneva",
+    "country": "Switzerland",
+    "timeZone": "Europe/Zurich",
+    "summary": "Central European Time global diplomatic and banking center on Lake Geneva."
+  },
+  {
+    "slug": "manchester-gb",
+    "name": "Manchester",
+    "country": "United Kingdom",
+    "timeZone": "Europe/London",
+    "summary": "Greenwich Mean Time and British Summer Time major city in northwest England."
+  },
+  {
+    "slug": "edinburgh-gb",
+    "name": "Edinburgh",
+    "country": "United Kingdom",
+    "timeZone": "Europe/London",
+    "summary": "Greenwich Mean Time and British Summer Time historic capital of Scotland."
+  },
+  {
+    "slug": "montreal-ca",
+    "name": "Montreal",
+    "country": "Canada",
+    "timeZone": "America/Toronto",
+    "summary": "Eastern Time cultural and economic hub in Quebec, Canada."
+  },
+  {
+    "slug": "calgary-ca",
+    "name": "Calgary",
+    "country": "Canada",
+    "timeZone": "America/Edmonton",
+    "summary": "Mountain Time energy and commercial center in Alberta, Canada."
+  },
+  {
+    "slug": "miami-us",
+    "name": "Miami",
+    "country": "United States",
+    "timeZone": "America/New_York",
+    "summary": "Eastern Time international finance, cruise, and Latin American gateway in Florida."
+  },
+  {
+    "slug": "san-francisco-us",
+    "name": "San Francisco",
+    "country": "United States",
+    "timeZone": "America/Los_Angeles",
+    "summary": "Pacific Time technology and financial center in northern California."
+  },
+  {
+    "slug": "seattle-us",
+    "name": "Seattle",
+    "country": "United States",
+    "timeZone": "America/Los_Angeles",
+    "summary": "Pacific Time coastal seaport and technology hub in Washington State."
+  },
+  {
+    "slug": "boston-us",
+    "name": "Boston",
+    "country": "United States",
+    "timeZone": "America/New_York",
+    "summary": "Eastern Time historic port city and academic center in Massachusetts."
+  },
+  {
+    "slug": "dallas-us",
+    "name": "Dallas",
+    "country": "United States",
+    "timeZone": "America/Chicago",
+    "summary": "Central Time major business and aviation hub in north Texas."
+  },
+  {
+    "slug": "houston-us",
+    "name": "Houston",
+    "country": "United States",
+    "timeZone": "America/Chicago",
+    "summary": "Central Time energy, aerospace, and Gulf Coast port metropolis in Texas."
+  },
+  {
+    "slug": "atlanta-us",
+    "name": "Atlanta",
+    "country": "United States",
+    "timeZone": "America/New_York",
+    "summary": "Eastern Time southeastern commercial center and major global air hub."
+  },
+  {
+    "slug": "denver-us",
+    "name": "Denver",
+    "country": "United States",
+    "timeZone": "America/Denver",
+    "summary": "Mountain Time commercial hub at the base of the Rocky Mountains."
+  },
+  {
+    "slug": "buenos-aires-ar",
+    "name": "Buenos Aires",
+    "country": "Argentina",
+    "timeZone": "America/Argentina/Buenos_Aires",
+    "summary": "Argentina Time capital city and major South American port."
+  },
+  {
+    "slug": "santiago-cl",
+    "name": "Santiago",
+    "country": "Chile",
+    "timeZone": "America/Santiago",
+    "summary": "Chile Time capital city nestled in a valley surrounded by the Andes."
   }
 ]
