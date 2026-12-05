@@ -187,5 +187,110 @@
     "country": "United States",
     "timeZone": "Pacific/Honolulu",
     "summary": "Hawaii-Aleutian Standard Time capital of Hawaii."
+  },
+  {
+    "slug": "amsterdam-nl",
+    "name": "Amsterdam",
+    "country": "Netherlands",
+    "timeZone": "Europe/Amsterdam",
+    "summary": "Central European Time canal capital and major European aviation hub."
+  },
+  {
+    "slug": "istanbul-tr",
+    "name": "Istanbul",
+    "country": "Turkey",
+    "timeZone": "Europe/Istanbul",
+    "summary": "Turkey Time transcontinental metropolis spanning Europe and Asia."
+  },
+  {
+    "slug": "vienna-at",
+    "name": "Vienna",
+    "country": "Austria",
+    "timeZone": "Europe/Vienna",
+    "summary": "Central European Time capital city on the Danube River."
+  },
+  {
+    "slug": "prague-cz",
+    "name": "Prague",
+    "country": "Czech Republic",
+    "timeZone": "Europe/Prague",
+    "summary": "Central European Time historic capital of the Czech Republic."
+  },
+  {
+    "slug": "warsaw-pl",
+    "name": "Warsaw",
+    "country": "Poland",
+    "timeZone": "Europe/Warsaw",
+    "summary": "Central European Time capital and largest city of Poland."
+  },
+  {
+    "slug": "stockholm-se",
+    "name": "Stockholm",
+    "country": "Sweden",
+    "timeZone": "Europe/Stockholm",
+    "summary": "Central European Time Nordic capital built across fourteen islands."
+  },
+  {
+    "slug": "dublin-ie",
+    "name": "Dublin",
+    "country": "Ireland",
+    "timeZone": "Europe/Dublin",
+    "summary": "Greenwich Mean Time and Irish Standard Time capital of Ireland."
+  },
+  {
+    "slug": "lisbon-pt",
+    "name": "Lisbon",
+    "country": "Portugal",
+    "timeZone": "Europe/Lisbon",
+    "summary": "Western European Time Atlantic coastal capital of Portugal."
+  },
+  {
+    "slug": "athens-gr",
+    "name": "Athens",
+    "country": "Greece",
+    "timeZone": "Europe/Athens",
+    "summary": "Eastern European Time capital city of Greece."
+  },
+  {
+    "slug": "manila-ph",
+    "name": "Manila",
+    "country": "Philippines",
+    "timeZone": "Asia/Manila",
+    "summary": "Philippine Standard Time capital city and major Pacific port."
+  },
+  {
+    "slug": "jakarta-id",
+    "name": "Jakarta",
+    "country": "Indonesia",
+    "timeZone": "Asia/Jakarta",
+    "summary": "Western Indonesia Time economic center on the island of Java."
+  },
+  {
+    "slug": "kuala-lumpur-my",
+    "name": "Kuala Lumpur",
+    "country": "Malaysia",
+    "timeZone": "Asia/Kuala_Lumpur",
+    "summary": "Malaysia Time capital city and Southeast Asian business center."
+  },
+  {
+    "slug": "taipei-tw",
+    "name": "Taipei",
+    "country": "Taiwan",
+    "timeZone": "Asia/Taipei",
+    "summary": "Taipei Standard Time capital and technology hub of Taiwan."
+  },
+  {
+    "slug": "melbourne-au",
+    "name": "Melbourne",
+    "country": "Australia",
+    "timeZone": "Australia/Melbourne",
+    "summary": "Australian Eastern Time cultural and sporting hub in Victoria."
+  },
+  {
+    "slug": "vancouver-ca",
+    "name": "Vancouver",
+    "country": "Canada",
+    "timeZone": "America/Vancouver",
+    "summary": "Pacific Time coastal seaport and gateway in British Columbia."
   }
 ]
