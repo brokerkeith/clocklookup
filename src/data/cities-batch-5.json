@@ -467,5 +467,145 @@
     "country": "Chile",
     "timeZone": "America/Santiago",
     "summary": "Chile Time capital city nestled in a valley surrounded by the Andes."
+  },
+  {
+    "slug": "lima-pe",
+    "name": "Lima",
+    "country": "Peru",
+    "timeZone": "America/Lima",
+    "summary": "Peru Time coastal capital overlooking the Pacific Ocean."
+  },
+  {
+    "slug": "bogota-co",
+    "name": "Bogota",
+    "country": "Colombia",
+    "timeZone": "America/Bogota",
+    "summary": "Colombia Time high-altitude capital city in the Andes."
+  },
+  {
+    "slug": "caracas-ve",
+    "name": "Caracas",
+    "country": "Venezuela",
+    "timeZone": "America/Caracas",
+    "summary": "Venezuela Time capital city in a northern mountain valley."
+  },
+  {
+    "slug": "ottawa-ca",
+    "name": "Ottawa",
+    "country": "Canada",
+    "timeZone": "America/Toronto",
+    "summary": "Eastern Time federal capital of Canada along the Ottawa River."
+  },
+  {
+    "slug": "edmonton-ca",
+    "name": "Edmonton",
+    "country": "Canada",
+    "timeZone": "America/Edmonton",
+    "summary": "Mountain Time northern capital city of Alberta, Canada."
+  },
+  {
+    "slug": "washington-dc-us",
+    "name": "Washington, D.C.",
+    "country": "United States",
+    "timeZone": "America/New_York",
+    "summary": "Eastern Time capital city of the United States."
+  },
+  {
+    "slug": "philadelphia-us",
+    "name": "Philadelphia",
+    "country": "United States",
+    "timeZone": "America/New_York",
+    "summary": "Eastern Time historic port city and metropolis in Pennsylvania."
+  },
+  {
+    "slug": "phoenix-us",
+    "name": "Phoenix",
+    "country": "United States",
+    "timeZone": "America/Phoenix",
+    "summary": "Mountain Standard Time desert capital of Arizona."
+  },
+  {
+    "slug": "las-vegas-us",
+    "name": "Las Vegas",
+    "country": "United States",
+    "timeZone": "America/Los_Angeles",
+    "summary": "Pacific Time resort and entertainment hub in southern Nevada."
+  },
+  {
+    "slug": "orlando-us",
+    "name": "Orlando",
+    "country": "United States",
+    "timeZone": "America/New_York",
+    "summary": "Eastern Time theme park and travel hub in central Florida."
+  },
+  {
+    "slug": "austin-us",
+    "name": "Austin",
+    "country": "United States",
+    "timeZone": "America/Chicago",
+    "summary": "Central Time capital city and technology hub of Texas."
+  },
+  {
+    "slug": "nairobi-ke",
+    "name": "Nairobi",
+    "country": "Kenya",
+    "timeZone": "Africa/Nairobi",
+    "summary": "East Africa Time capital city and major East African aviation hub."
+  },
+  {
+    "slug": "casablanca-ma",
+    "name": "Casablanca",
+    "country": "Morocco",
+    "timeZone": "Africa/Casablanca",
+    "summary": "Western European Time Atlantic port and business center of Morocco."
+  },
+  {
+    "slug": "lagos-ng",
+    "name": "Lagos",
+    "country": "Nigeria",
+    "timeZone": "Africa/Lagos",
+    "summary": "West Africa Time coastal megacity and commercial center in Nigeria."
+  },
+  {
+    "slug": "doha-qa",
+    "name": "Doha",
+    "country": "Qatar",
+    "timeZone": "Asia/Qatar",
+    "summary": "Arabia Standard Time Persian Gulf capital and aviation hub of Qatar."
+  },
+  {
+    "slug": "abu-dhabi-ae",
+    "name": "Abu Dhabi",
+    "country": "United Arab Emirates",
+    "timeZone": "Asia/Dubai",
+    "summary": "Gulf Standard Time capital city of the United Arab Emirates."
+  },
+  {
+    "slug": "delhi-in",
+    "name": "New Delhi",
+    "country": "India",
+    "timeZone": "Asia/Kolkata",
+    "summary": "India Standard Time capital region of northern India."
+  },
+  {
+    "slug": "bengaluru-in",
+    "name": "Bengaluru",
+    "country": "India",
+    "timeZone": "Asia/Kolkata",
+    "summary": "India Standard Time technology and software hub in southern India."
+  },
+  {
+    "slug": "shanghai-cn",
+    "name": "Shanghai",
+    "country": "China",
+    "timeZone": "Asia/Shanghai",
+    "summary": "China Standard Time global financial center and container port."
+  },
+  {
+    "slug": "beijing-cn",
+    "name": "Beijing",
+    "country": "China",
+    "timeZone": "Asia/Shanghai",
+    "summary": "China Standard Time capital city of China."
   }
 ]
