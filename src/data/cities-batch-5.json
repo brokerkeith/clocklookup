@@ -12,5 +12,180 @@
     "country": "Trinidad and Tobago",
     "timeZone": "America/Port_of_Spain",
     "summary": "Atlantic Standard Time capital city of Trinidad and Tobago."
+  },
+  {
+    "slug": "london-gb",
+    "name": "London",
+    "country": "United Kingdom",
+    "timeZone": "Europe/London",
+    "summary": "Greenwich Mean Time and British Summer Time global financial and cultural hub."
+  },
+  {
+    "slug": "new-york-us",
+    "name": "New York",
+    "country": "United States",
+    "timeZone": "America/New_York",
+    "summary": "Eastern Time financial center and major international gateway."
+  },
+  {
+    "slug": "tokyo-jp",
+    "name": "Tokyo",
+    "country": "Japan",
+    "timeZone": "Asia/Tokyo",
+    "summary": "Japan Standard Time capital and dense global metropolis."
+  },
+  {
+    "slug": "paris-fr",
+    "name": "Paris",
+    "country": "France",
+    "timeZone": "Europe/Paris",
+    "summary": "Central European Time capital city on the Seine River."
+  },
+  {
+    "slug": "dubai-ae",
+    "name": "Dubai",
+    "country": "United Arab Emirates",
+    "timeZone": "Asia/Dubai",
+    "summary": "Gulf Standard Time aviation and commercial hub in the United Arab Emirates."
+  },
+  {
+    "slug": "singapore-sg",
+    "name": "Singapore",
+    "country": "Singapore",
+    "timeZone": "Asia/Singapore",
+    "summary": "Singapore Standard Time island city-state and Southeast Asian trade hub."
+  },
+  {
+    "slug": "sydney-au",
+    "name": "Sydney",
+    "country": "Australia",
+    "timeZone": "Australia/Sydney",
+    "summary": "Australian Eastern Time harbor city and financial center."
+  },
+  {
+    "slug": "los-angeles-us",
+    "name": "Los Angeles",
+    "country": "United States",
+    "timeZone": "America/Los_Angeles",
+    "summary": "Pacific Time entertainment, media, and Pacific Rim gateway."
+  },
+  {
+    "slug": "chicago-us",
+    "name": "Chicago",
+    "country": "United States",
+    "timeZone": "America/Chicago",
+    "summary": "Central Time Midwestern transport and financial hub."
+  },
+  {
+    "slug": "toronto-ca",
+    "name": "Toronto",
+    "country": "Canada",
+    "timeZone": "America/Toronto",
+    "summary": "Eastern Time commercial capital of Canada on Lake Ontario."
+  },
+  {
+    "slug": "mexico-city-mx",
+    "name": "Mexico City",
+    "country": "Mexico",
+    "timeZone": "America/Mexico_City",
+    "summary": "Central Time high-altitude capital city of Mexico."
+  },
+  {
+    "slug": "sao-paulo-br",
+    "name": "Sao Paulo",
+    "country": "Brazil",
+    "timeZone": "America/Sao_Paulo",
+    "summary": "Brasilia Time economic center of Brazil and South America."
+  },
+  {
+    "slug": "madrid-es",
+    "name": "Madrid",
+    "country": "Spain",
+    "timeZone": "Europe/Madrid",
+    "summary": "Central European Time capital city in central Spain."
+  },
+  {
+    "slug": "rome-it",
+    "name": "Rome",
+    "country": "Italy",
+    "timeZone": "Europe/Rome",
+    "summary": "Central European Time capital city of Italy."
+  },
+  {
+    "slug": "berlin-de",
+    "name": "Berlin",
+    "country": "Germany",
+    "timeZone": "Europe/Berlin",
+    "summary": "Central European Time capital city of Germany."
+  },
+  {
+    "slug": "zurich-ch",
+    "name": "Zurich",
+    "country": "Switzerland",
+    "timeZone": "Europe/Zurich",
+    "summary": "Central European Time banking and transit hub in Switzerland."
+  },
+  {
+    "slug": "mumbai-in",
+    "name": "Mumbai",
+    "country": "India",
+    "timeZone": "Asia/Kolkata",
+    "summary": "India Standard Time coastal financial and film hub."
+  },
+  {
+    "slug": "bangkok-th",
+    "name": "Bangkok",
+    "country": "Thailand",
+    "timeZone": "Asia/Bangkok",
+    "summary": "Indochina Time capital city and major travel hub of Thailand."
+  },
+  {
+    "slug": "seoul-kr",
+    "name": "Seoul",
+    "country": "South Korea",
+    "timeZone": "Asia/Seoul",
+    "summary": "Korea Standard Time capital city of South Korea."
+  },
+  {
+    "slug": "hong-kong-hk",
+    "name": "Hong Kong",
+    "country": "Hong Kong",
+    "timeZone": "Asia/Hong_Kong",
+    "summary": "Hong Kong Time international financial and harbor center."
+  },
+  {
+    "slug": "riyadh-sa",
+    "name": "Riyadh",
+    "country": "Saudi Arabia",
+    "timeZone": "Asia/Riyadh",
+    "summary": "Arabia Standard Time capital city of Saudi Arabia."
+  },
+  {
+    "slug": "cairo-eg",
+    "name": "Cairo",
+    "country": "Egypt",
+    "timeZone": "Africa/Cairo",
+    "summary": "Eastern European Time capital city along the Nile River."
+  },
+  {
+    "slug": "johannesburg-za",
+    "name": "Johannesburg",
+    "country": "South Africa",
+    "timeZone": "Africa/Johannesburg",
+    "summary": "South Africa Standard Time economic center in southern Africa."
+  },
+  {
+    "slug": "auckland-nz",
+    "name": "Auckland",
+    "country": "New Zealand",
+    "timeZone": "Pacific/Auckland",
+    "summary": "New Zealand Time harbor city on the North Island."
+  },
+  {
+    "slug": "honolulu-hi",
+    "name": "Honolulu",
+    "country": "United States",
+    "timeZone": "Pacific/Honolulu",
+    "summary": "Hawaii-Aleutian Standard Time capital of Hawaii."
   }
 ]
