@@ -607,5 +607,180 @@
     "country": "China",
     "timeZone": "Asia/Shanghai",
     "summary": "China Standard Time capital city of China."
+  },
+  {
+    "slug": "dubai-marina-ae",
+    "name": "Dubai Marina",
+    "country": "United Arab Emirates",
+    "timeZone": "Asia/Dubai",
+    "summary": "Gulf Standard Time waterfront district and commercial hub in Dubai."
+  },
+  {
+    "slug": "riyadh-olaya-sa",
+    "name": "Olaya Riyadh",
+    "country": "Saudi Arabia",
+    "timeZone": "Asia/Riyadh",
+    "summary": "Arabia Standard Time business district in Riyadh, Saudi Arabia."
+  },
+  {
+    "slug": "london-city-gb",
+    "name": "City of London",
+    "country": "United Kingdom",
+    "timeZone": "Europe/London",
+    "summary": "Greenwich Mean Time and British Summer Time historic financial core of London."
+  },
+  {
+    "slug": "paris-la-defense-fr",
+    "name": "La Defense Paris",
+    "country": "France",
+    "timeZone": "Europe/Paris",
+    "summary": "Central European Time major business district in the Paris metropolitan area."
+  },
+  {
+    "slug": "new-york-manhattan-us",
+    "name": "Manhattan New York",
+    "country": "United States",
+    "timeZone": "America/New_York",
+    "summary": "Eastern Time central borough and global financial hub of New York City."
+  },
+  {
+    "slug": "tokyo-shinjuku-jp",
+    "name": "Shinjuku Tokyo",
+    "country": "Japan",
+    "timeZone": "Asia/Tokyo",
+    "summary": "Japan Standard Time major commercial and transit district in central Tokyo."
+  },
+  {
+    "slug": "singapore-orchard-sg",
+    "name": "Orchard Singapore",
+    "country": "Singapore",
+    "timeZone": "Asia/Singapore",
+    "summary": "Singapore Standard Time central retail and commercial corridor in Singapore."
+  },
+  {
+    "slug": "sydney-cbd-au",
+    "name": "Sydney CBD",
+    "country": "Australia",
+    "timeZone": "Australia/Sydney",
+    "summary": "Australian Eastern Time central business district of Sydney, Australia."
+  },
+  {
+    "slug": "toronto-downtown-ca",
+    "name": "Downtown Toronto",
+    "country": "Canada",
+    "timeZone": "America/Toronto",
+    "summary": "Eastern Time financial and commercial core of Toronto, Canada."
+  },
+  {
+    "slug": "los-angeles-downtown-us",
+    "name": "Downtown Los Angeles",
+    "country": "United States",
+    "timeZone": "America/Los_Angeles",
+    "summary": "Pacific Time central business district of Los Angeles, California."
+  },
+  {
+    "slug": "chicago-loop-us",
+    "name": "The Loop Chicago",
+    "country": "United States",
+    "timeZone": "America/Chicago",
+    "summary": "Central Time historic financial and transit core of Chicago, Illinois."
+  },
+  {
+    "slug": "hong-kong-central-hk",
+    "name": "Central Hong Kong",
+    "country": "Hong Kong",
+    "timeZone": "Asia/Hong_Kong",
+    "summary": "Hong Kong Time central business and banking district of Hong Kong."
+  },
+  {
+    "slug": "seoul-gangnam-kr",
+    "name": "Gangnam Seoul",
+    "country": "South Korea",
+    "timeZone": "Asia/Seoul",
+    "summary": "Korea Standard Time commercial and technology district in Seoul, South Korea."
+  },
+  {
+    "slug": "mumbai-bkc-in",
+    "name": "Bandra Kurla Mumbai",
+    "country": "India",
+    "timeZone": "Asia/Kolkata",
+    "summary": "India Standard Time modern corporate and financial hub in Mumbai, India."
+  },
+  {
+    "slug": "bangkok-silom-th",
+    "name": "Silom Bangkok",
+    "country": "Thailand",
+    "timeZone": "Asia/Bangkok",
+    "summary": "Indochina Time commercial and banking district in Bangkok, Thailand."
+  },
+  {
+    "slug": "sao-paulo-paulista-br",
+    "name": "Avenida Paulista Sao Paulo",
+    "country": "Brazil",
+    "timeZone": "America/Sao_Paulo",
+    "summary": "Brasilia Time financial avenue and cultural corridor in Sao Paulo, Brazil."
+  },
+  {
+    "slug": "mexico-city-reforma-mx",
+    "name": "Paseo de la Reforma Mexico City",
+    "country": "Mexico",
+    "timeZone": "America/Mexico_City",
+    "summary": "Central Time major avenue and financial corridor in Mexico City."
+  },
+  {
+    "slug": "madrid-salamanca-es",
+    "name": "Salamanca Madrid",
+    "country": "Spain",
+    "timeZone": "Europe/Madrid",
+    "summary": "Central European Time upscale commercial and residential district in Madrid."
+  },
+  {
+    "slug": "rome-centro-storico-it",
+    "name": "Centro Storico Rome",
+    "country": "Italy",
+    "timeZone": "Europe/Rome",
+    "summary": "Central European Time historic center and landmark district of Rome, Italy."
+  },
+  {
+    "slug": "berlin-mitte-de",
+    "name": "Mitte Berlin",
+    "country": "Germany",
+    "timeZone": "Europe/Berlin",
+    "summary": "Central European Time central borough and government district of Berlin."
+  },
+  {
+    "slug": "zurich-bahnhofstrasse-ch",
+    "name": "Bahnhofstrasse Zurich",
+    "country": "Switzerland",
+    "timeZone": "Europe/Zurich",
+    "summary": "Central European Time banking and commercial avenue in Zurich, Switzerland."
+  },
+  {
+    "slug": "amsterdam-zuidas-nl",
+    "name": "Zuidas Amsterdam",
+    "country": "Netherlands",
+    "timeZone": "Europe/Amsterdam",
+    "summary": "Central European Time international business district in Amsterdam, Netherlands."
+  },
+  {
+    "slug": "istanbul-levent-tr",
+    "name": "Levent Istanbul",
+    "country": "Turkey",
+    "timeZone": "Europe/Istanbul",
+    "summary": "Turkey Time high-rise business and financial district in Istanbul."
+  },
+  {
+    "slug": "johannesburg-sandton-za",
+    "name": "Sandton Johannesburg",
+    "country": "South Africa",
+    "timeZone": "Africa/Johannesburg",
+    "summary": "South Africa Standard Time financial district in Johannesburg, South Africa."
+  },
+  {
+    "slug": "auckland-britomart-nz",
+    "name": "Britomart Auckland",
+    "country": "New Zealand",
+    "timeZone": "Pacific/Auckland",
+    "summary": "New Zealand Time waterfront and transit precinct in Auckland, New Zealand."
   }
 ]   
