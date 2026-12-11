@@ -13,17 +13,50 @@ interface Props {
 }
 
 const { city } = Astro.props;
+
+const canonicalUrl = `https://clocklookup.com/time/${city.slug}/`;
+const pageTitle = `Current Time in ${city.name}, ${city.country} — Clocklookup.com`;
+const pageDescription = `Live exact time, date, daylight status, and time zone details for ${city.name}, ${city.country} (${city.timeZone}) on Clocklookup.com.`;
+
+const pageSchema = {
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  name: pageTitle,
+  description: pageDescription,
+  url: canonicalUrl,
+  isPartOf: {
+    "@type": "WebSite",
+    name: "ClockLookup.com",
+    url: "https://clocklookup.com/",
+  },
+  breadcrumb: {
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      {
+        "@type": "ListItem",
+        position: 1,
+        name: "All World Clocks",
+        item: "https://clocklookup.com/",
+      },
+      {
+        "@type": "ListItem",
+        position: 2,
+        name: `${city.name}, ${city.country}`,
+        item: canonicalUrl,
+      },
+    ],
+  },
+};
 ---
 
 <html lang="en">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Current Time in {city.name}, {city.country} — Clocklookup.com</title>
-    <meta
-      name="description"
-      content={`Live exact time, date, daylight status, and time zone details for ${city.name}, ${city.country} (${city.timeZone}) on Clocklookup.com.`}
-    />
+    <title>{pageTitle}</title>
+    <meta name="description" content={pageDescription} />
+    <link rel="canonical" href={canonicalUrl} />
+    <script type="application/ld+json" set:html={JSON.stringify(pageSchema)} />
     <style>
       :root {
         --bg: #0f172a;
