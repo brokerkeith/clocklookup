@@ -1,3 +1,18 @@
+---
+const siteName = 'ClockLookup.com';
+const siteUrl = 'https://clocklookup.com/';
+const siteDescription =
+	'Live local time, UTC/GMT offsets, time zone identifiers, and daylight saving status for cities and business districts worldwide.';
+
+const websiteSchema = {
+	'@context': 'https://schema.org',
+	'@type': 'WebSite',
+	name: siteName,
+	url: siteUrl,
+	description: siteDescription,
+};
+---
+
 <!doctype html>
 <html lang="en">
 	<head>
@@ -7,6 +22,7 @@
 		<link rel="icon" href="/favicon.ico" />
 		<meta name="generator" content={Astro.generator} />
 		<title>Astro Basics</title>
+		<script type="application/ld+json" set:html={JSON.stringify(websiteSchema)} />
 	</head>
 	<body>
 		<slot />
