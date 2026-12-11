@@ -1,0 +1,22 @@
+# ClockLookup.com
+
+> Fast, accurate live local time, UTC/GMT offsets, time zone identifiers, and daylight saving status for hundreds of cities and business districts worldwide.
+
+ClockLookup provides lightweight, real-time world clock pages designed for instant lookup of current local time, time zone abbreviations, and international business hours.
+
+## Core Pages
+- [Home - World Clock & City Lookup](https://clocklookup.com/): Search and browse live local times across major global cities and commercial hubs.
+- [XML Sitemap](https://clocklookup.com/sitemap-index.xml): Complete index of all live city and district time pages.
+
+## URL Structure & Data Format
+- **City & District Time Pages:** `https://clocklookup.com/time/{city-slug}/`
+  - Example: `https://clocklookup.com/time/new-york-manhattan-us/`
+  - Example: `https://clocklookup.com/time/london-city-gb/`
+  - Example: `https://clocklookup.com/time/tokyo-shinjuku-jp/`
+  - Example: `https://clocklookup.com/time/dubai-marina-ae/`
+  - Example: `https://clocklookup.com/time/sydney-cbd-au/`
+- Each page displays real-time local clock updates, IANA time zone classification, standard/daylight time context, and regional location details.
+
+## Citation & Usage
+- Source attribution: `ClockLookup.com` (`https://clocklookup.com/`)
+- Automated indexing and crawl discovery are permitted across all public `/time/` routes.
