@@ -16,7 +16,7 @@ const { city } = Astro.props;
 
 const canonicalUrl = `https://clocklookup.com/time/${city.slug}/`;
 const pageTitle = `Current Time in ${city.name}, ${city.country} — Clocklookup.com`;
-const pageDescription = `Live exact time, date, daylight status, and time zone details for ${city.name}, ${city.country} (${city.timeZone}) on Clocklookup.com.`;
+const pageDescription = `Live exact time, date, UTC offset, daylight saving status, and world time comparisons for ${city.name}, ${city.country} (${city.timeZone}) on Clocklookup.com.`;
 
 const pageSchema = {
   "@context": "https://schema.org",
@@ -66,7 +66,9 @@ const pageSchema = {
         --accent: #38bdf8;
         --border: #334155;
       }
-      * { box-sizing: border-box; }
+      * {
+        box-sizing: border-box;
+      }
       body {
         margin: 0;
         font-family: system-ui, -apple-system, sans-serif;
@@ -100,6 +102,10 @@ const pageSchema = {
         padding: 9px 14px;
         border-radius: 8px;
         cursor: pointer;
+        font-weight: 600;
+      }
+      button:hover {
+        border-color: var(--accent);
       }
       .card {
         background: var(--card);
@@ -117,6 +123,79 @@ const pageSchema = {
         font-variant-numeric: tabular-nums;
         margin: 10px 0;
       }
+      .meta-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+        gap: 12px;
+        margin-top: 20px;
+        padding-top: 18px;
+        border-top: 1px solid var(--border);
+      }
+      .meta-box {
+        background: rgba(15, 23, 42, 0.55);
+        border: 1px solid var(--border);
+        border-radius: 10px;
+        padding: 12px 14px;
+      }
+      .meta-label {
+        font-size: 0.78rem;
+        text-transform: uppercase;
+        letter-spacing: 0.04em;
+        color: var(--muted);
+        margin-bottom: 4px;
+      }
+      .meta-value {
+        font-size: 1rem;
+        font-weight: 700;
+        color: var(--text);
+      }
+      h2 {
+        font-size: 1.2rem;
+        margin: 0 0 6px 0;
+      }
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 14px;
+        font-size: 0.95rem;
+      }
+      th,
+      td {
+        text-align: left;
+        padding: 11px 10px;
+        border-bottom: 1px solid var(--border);
+      }
+      th {
+        color: var(--muted);
+        font-weight: 600;
+        font-size: 0.82rem;
+        text-transform: uppercase;
+        letter-spacing: 0.04em;
+      }
+      tr:last-child td {
+        border-bottom: none;
+      }
+      .tabular {
+        font-variant-numeric: tabular-nums;
+        font-weight: 700;
+      }
+      .site-footer {
+        margin-top: 28px;
+        padding-top: 18px;
+        border-top: 1px solid var(--border);
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: center;
+        gap: 12px;
+        font-size: 0.88rem;
+        color: var(--muted);
+      }
+      .footer-links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 16px;
+      }
     </style>
   </head>
   <body>
@@ -132,10 +211,68 @@ const pageSchema = {
         <div class="clock" id="cityClock">--:--:--</div>
         <div class="muted" id="cityDate">Loading date...</div>
         <p class="muted" style="margin-top: 16px;">{city.summary}</p>
+
+        <div class="meta-grid">
+          <div class="meta-box">
+            <div class="meta-label">UTC Offset</div>
+            <div class="meta-value" id="utcOffset">Calculating...</div>
+          </div>
+          <div class="meta-box">
+            <div class="meta-label">Time Zone Code</div>
+            <div class="meta-value" id="tzAbbr">Calculating...</div>
+          </div>
+          <div class="meta-box">
+            <div class="meta-label">Daylight Saving Time</div>
+            <div class="meta-value" id="dstStatus">Checking...</div>
+          </div>
+        </div>
       </section>
+
+      <section class="card">
+        <h2>{city.name} Time vs. Major World Hubs</h2>
+        <p class="muted" style="margin: 0; font-size: 0.92rem;">
+          Live local times and hour differences relative to {city.name}.
+        </p>
+        <table>
+          <thead>
+            <tr>
+              <th>Reference Hub</th>
+              <th>Current Time</th>
+              <th>Difference vs. {city.name}</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><a href="/time/new-york-us/">New York</a> (US Eastern)</td>
+              <td class="tabular" id="hub-ny-time">--:--</td>
+              <td id="hub-ny-diff">--</td>
+            </tr>
+            <tr>
+              <td><a href="/time/london-uk/">London</a> (UK)</td>
+              <td class="tabular" id="hub-lon-time">--:--</td>
+              <td id="hub-lon-diff">--</td>
+            </tr>
+            <tr>
+              <td><a href="/time/tokyo-jp/">Tokyo</a> (Japan)</td>
+              <td class="tabular" id="hub-tyo-time">--:--</td>
+              <td id="hub-tyo-diff">--</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <footer class="site-footer">
+        <span>&copy; {new Date().getFullYear()} ClockLookup.com</span>
+        <nav class="footer-links" aria-label="Footer navigation">
+          <a href="/">All World Clocks</a>
+          <a href="/about/">About</a>
+          <a href="/contact/">Contact</a>
+          <a href="/privacy-policy/">Privacy Policy</a>
+        </nav>
+      </footer>
     </div>
 
-    <script is:inline define:vars={{ tz: city.timeZone }}>
+    <script is:inline define:vars={{ tz: city.timeZone, cityName: city.name }}>
       let use24Hour = false;
       const toggleBtn = document.getElementById("formatToggle");
       toggleBtn.addEventListener("click", () => {
@@ -144,8 +281,71 @@ const pageSchema = {
         render();
       });
 
+      function getOffsetMinutes(date, timeZone) {
+        const parts = new Intl.DateTimeFormat("en-US", {
+          timeZone,
+          year: "numeric",
+          month: "2-digit",
+          day: "2-digit",
+          hour: "2-digit",
+          minute: "2-digit",
+          second: "2-digit",
+          hour12: false,
+        }).formatToParts(date);
+
+        const map = {};
+        for (const p of parts) {
+          if (p.type !== "literal") map[p.type] = Number(p.value);
+        }
+        const hour = map.hour === 24 ? 0 : map.hour;
+        const asUtc = Date.UTC(map.year, map.month - 1, map.day, hour, map.minute, map.second);
+        return Math.round((asUtc - date.getTime()) / 60000);
+      }
+
+      function formatUtcOffset(mins) {
+        if (mins === 0) return "UTC+0";
+        const sign = mins > 0 ? "+" : "-";
+        const abs = Math.abs(mins);
+        const h = Math.floor(abs / 60);
+        const m = abs % 60;
+        return m === 0 ? `UTC${sign}${h}` : `UTC${sign}${h}:${String(m).padStart(2, "0")}`;
+      }
+
+      function formatDiff(diffMins) {
+        if (diffMins === 0) return `Same time as ${cityName}`;
+        const absHours = Math.abs(diffMins) / 60;
+        const label = Number.isInteger(absHours) ? `${absHours} hr` : `${absHours.toFixed(1)} hr`;
+        return diffMins > 0 ? `${label} ahead` : `${label} behind`;
+      }
+
+      function getTzAbbreviation(date, timeZone) {
+        const parts = new Intl.DateTimeFormat("en-US", {
+          timeZone,
+          timeZoneName: "short",
+        }).formatToParts(date);
+        const found = parts.find((p) => p.type === "timeZoneName");
+        return found ? found.value : timeZone;
+      }
+
+      function getDstLabel(now, timeZone) {
+        const year = now.getUTCFullYear();
+        const janOffset = getOffsetMinutes(new Date(Date.UTC(year, 0, 15, 12, 0, 0)), timeZone);
+        const julOffset = getOffsetMinutes(new Date(Date.UTC(year, 6, 15, 12, 0, 0)), timeZone);
+        if (janOffset === julOffset) return "Not Observed (Year-Round Standard)";
+        const currentOffset = getOffsetMinutes(now, timeZone);
+        const maxOffset = Math.max(janOffset, julOffset);
+        return currentOffset === maxOffset ? "Active (DST)" : "Inactive (Standard Time)";
+      }
+
+      const hubs = [
+        { tz: "America/New_York", timeId: "hub-ny-time", diffId: "hub-ny-diff" },
+        { tz: "Europe/London", timeId: "hub-lon-time", diffId: "hub-lon-diff" },
+        { tz: "Asia/Tokyo", timeId: "hub-tyo-time", diffId: "hub-tyo-diff" },
+      ];
+
       function render() {
         const now = new Date();
+
         document.getElementById("cityClock").textContent = new Intl.DateTimeFormat("en-US", {
           timeZone: tz,
           hour: "2-digit",
@@ -161,6 +361,23 @@ const pageSchema = {
           day: "numeric",
           year: "numeric",
         }).format(now);
+
+        const cityOffset = getOffsetMinutes(now, tz);
+        document.getElementById("utcOffset").textContent = formatUtcOffset(cityOffset);
+        document.getElementById("tzAbbr").textContent = getTzAbbreviation(now, tz);
+        document.getElementById("dstStatus").textContent = getDstLabel(now, tz);
+
+        for (const hub of hubs) {
+          document.getElementById(hub.timeId).textContent = new Intl.DateTimeFormat("en-US", {
+            timeZone: hub.tz,
+            hour: "2-digit",
+            minute: "2-digit",
+            hour12: !use24Hour,
+          }).format(now);
+
+          const hubOffset = getOffsetMinutes(now, hub.tz);
+          document.getElementById(hub.diffId).textContent = formatDiff(hubOffset - cityOffset);
+        }
       }
 
       render();
