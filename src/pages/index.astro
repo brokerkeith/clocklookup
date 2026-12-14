@@ -1,6 +1,13 @@
 ---
-import { majorCities } from "../data/cities";
----
+import { majorCities, allCities } from "../data/cities";
+
+const searchableCities = allCities.map((c) => ({
+  name: c.name,
+  country: c.country,
+  slug: c.slug,
+  timeZone: c.timeZone,
+}));
+-----
 <html lang="en">
   <head>
     <meta charset="utf-8" />
@@ -266,6 +273,49 @@ import { majorCities } from "../data/cities";
         font-size: 0.85rem;
         margin-top: 4px;
       }
+      .directory-results {
+        display: none;
+        margin-top: 10px;
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 12px;
+        padding: 12px;
+      }
+      .directory-results.active {
+        display: block;
+      }
+      .directory-header {
+        font-size: 0.82rem;
+        color: var(--muted);
+        margin-bottom: 10px;
+      }
+      .directory-list {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+        gap: 8px;
+      }
+      .directory-item {
+        display: block;
+        padding: 9px 12px;
+        border-radius: 8px;
+        background: var(--card-alt);
+        border: 1px solid var(--border);
+        color: var(--text);
+        text-decoration: none;
+      }
+      .directory-item:hover {
+        border-color: var(--accent);
+      }
+      .directory-city {
+        font-weight: 700;
+        color: var(--accent);
+        font-size: 0.92rem;
+      }
+      .directory-meta {
+        font-size: 0.78rem;
+        color: var(--muted);
+        margin-top: 2px;
+      }
       .site-footer {
         margin-top: 36px;
         padding-top: 20px;
@@ -372,9 +422,13 @@ import { majorCities } from "../data/cities";
         <input
           id="citySearch"
           type="search"
-          placeholder="Filter 24 world clocks by city, country, or region (e.g., Tokyo, London, Japan)..."
-          aria-label="Filter world clocks"
+          placeholder="Search all 2,000+ cities by city, state, country, or time zone..."
+          aria-label="Search all world clocks"
         />
+        <div class="directory-results" id="directoryResults" aria-live="polite">
+          <div class="directory-header" id="directoryCount"></div>
+          <div class="directory-list" id="directoryList"></div>
+        </div>
       </div>
 
       <section class="grid" id="worldGrid">
@@ -407,7 +461,7 @@ import { majorCities } from "../data/cities";
       </footer>
     </div>
 
-    <script is:inline>
+    <script is:inline define:vars={{ searchableCities }}>
       let use24Hour = false;
       const localZone = Intl.DateTimeFormat().resolvedOptions().timeZone || "UTC";
       document.getElementById("localZone").textContent = localZone;
@@ -429,12 +483,47 @@ import { majorCities } from "../data/cities";
 
       const searchInput = document.getElementById("citySearch");
       const cards = Array.from(document.querySelectorAll(".city-card"));
+      const directoryResults = document.getElementById("directoryResults");
+      const directoryCount = document.getElementById("directoryCount");
+      const directoryList = document.getElementById("directoryList");
+
       searchInput.addEventListener("input", () => {
         const term = searchInput.value.trim().toLowerCase();
+
         cards.forEach((card) => {
           const matches = !term || card.dataset.search.includes(term);
           card.style.display = matches ? "" : "none";
         });
+
+        if (term.length < 2) {
+          directoryResults.classList.remove("active");
+          directoryList.innerHTML = "";
+          return;
+        }
+
+        const matches = searchableCities
+          .filter(
+            (c) =>
+              c.name.toLowerCase().includes(term) ||
+              c.country.toLowerCase().includes(term) ||
+              c.timeZone.toLowerCase().includes(term)
+          )
+          .slice(0, 16);
+
+        directoryResults.classList.add("active");
+        if (matches.length === 0) {
+          directoryCount.textContent = `No matching cities found for "${searchInput.value.trim()}".`;
+          directoryList.innerHTML = "";
+          return;
+        }
+
+        directoryCount.textContent = `Matching pages in the 2,000-city directory (showing top ${matches.length}):`;
+        directoryList.innerHTML = matches
+          .map(
+            (c) =>
+              `<a class="directory-item" href="/time/${c.slug}/"><div class="directory-city">${c.name}</div><div class="directory-meta">${c.country} • ${c.timeZone}</div></a>`
+          )
+          .join("");
       });
 
       function formatTimeParts(date, timeZone) {
