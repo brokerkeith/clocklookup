@@ -1,15 +1,27 @@
 ---
+interface Props {
+	title?: string;
+	description?: string;
+}
+
+const {
+	title = 'ClockLookup.com — Exact Local Time & World Clocks',
+	description = 'Live local time, UTC/GMT offsets, time zone identifiers, and daylight saving status for cities and business districts worldwide.',
+} = Astro.props;
+
 const siteName = 'ClockLookup.com';
 const siteUrl = 'https://clocklookup.com/';
-const siteDescription =
-	'Live local time, UTC/GMT offsets, time zone identifiers, and daylight saving status for cities and business districts worldwide.';
+const normalizedPath = Astro.url.pathname.endsWith('/')
+	? Astro.url.pathname
+	: `${Astro.url.pathname}/`;
+const canonicalUrl = `https://clocklookup.com${normalizedPath}`;
 
 const websiteSchema = {
 	'@context': 'https://schema.org',
 	'@type': 'WebSite',
 	name: siteName,
 	url: siteUrl,
-	description: siteDescription,
+	description,
 };
 ---
 
@@ -21,7 +33,9 @@ const websiteSchema = {
 		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 		<link rel="icon" href="/favicon.ico" />
 		<meta name="generator" content={Astro.generator} />
-		<title>Astro Basics</title>
+		<title>{title}</title>
+		<meta name="description" content={description} />
+		<link rel="canonical" href={canonicalUrl} />
 		<script type="application/ld+json" set:html={JSON.stringify(websiteSchema)} />
 	</head>
 	<body>
