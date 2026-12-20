@@ -1,0 +1,136 @@
+﻿---
+import Layout from "../../layouts/Layout.astro";
+import { majorCities, type CityInfo } from "../../data/cities";
+
+// Deduplicate by slug and sort countries A-Z, cities A-Z
+const seen = new Set<string>();
+const uniqueCities: CityInfo[] = [];
+for (const city of majorCities) {
+  if (!seen.has(city.slug)) {
+    seen.add(city.slug);
+    uniqueCities.push(city);
+  }
+}
+
+const byCountry = new Map<string, CityInfo[]>();
+for (const city of uniqueCities) {
+  const country = city.country.trim();
+  if (!byCountry.has(country)) byCountry.set(country, []);
+  byCountry.get(country)!.push(city);
+}
+
+const sortedCountries = Array.from(byCountry.entries())
+  .sort(([a], [b]) => a.localeCompare(b))
+  .map(([country, cities]) => ({
+    country,
+    id: country.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, ""),
+    cities: cities.sort((a, b) => a.name.localeCompare(b.name)),
+  }));
+
+const totalCities = uniqueCities.length;
+const totalCountries = sortedCountries.length;
+---
+
+<Layout
+  title={`World Cities Directory (${totalCities.toLocaleString()}+ Locations) | ClockLookup.com`}
+  description={`Browse current local time and IANA time zones for ${totalCities.toLocaleString()}+ cities across ${totalCountries} countries and regions worldwide.`}
+>
+  <main class="max-w-5xl mx-auto px-4 py-10 text-slate-800 space-y-8">
+    <header class="space-y-3">
+      <a href="/" class="text-sm text-blue-600 hover:underline">&larr; Back to ClockLookup Home</a>
+      <h1 class="text-3xl font-bold text-slate-900">World Cities Time Directory</h1>
+      <p class="text-slate-600 max-w-2xl">
+        Browse <strong>{totalCities.toLocaleString()}</strong> cities across <strong>{totalCountries}</strong> countries and regions. Click any city to see its live local time, UTC offset, and Daylight Saving Time status.
+      </p>
+    </header>
+
+    <div class="sticky top-0 z-10 bg-white/95 backdrop-blur py-3 border-b border-slate-200">
+      <label for="directory-filter" class="sr-only">Filter cities or countries</label>
+      <input
+        id="directory-filter"
+        type="search"
+        placeholder="Filter by city or country (e.g. London, Canada, New York)..."
+        class="w-full max-w-md rounded-lg border border-slate-300 px-4 py-2 text-sm shadow-sm focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/20"
+      />
+      <p id="filter-status" class="mt-1.5 text-xs text-slate-500 hidden"></p>
+    </div>
+
+    <nav aria-label="Jump to country" class="bg-slate-50 border border-slate-200 rounded-xl p-4">
+      <h2 class="text-xs font-semibold uppercase tracking-wider text-slate-500 mb-3">Jump to Country</h2>
+      <div class="flex flex-wrap gap-2">
+        {sortedCountries.map(({ country, id, cities }) => (
+          <a
+            href={`#${id}`}
+            class="country-chip text-xs px-2.5 py-1 rounded-full bg-white border border-slate-200 text-slate-700 hover:border-blue-400 hover:text-blue-700 transition-colors"
+            data-country={country.toLowerCase()}
+          >
+            {country} <span class="text-slate-400">({cities.length})</span>
+          </a>
+        ))}
+      </div>
+    </nav>
+
+    <div class="space-y-10" id="country-sections">
+      {sortedCountries.map(({ country, id, cities }) => (
+        <section id={id} class="country-section scroll-mt-24" data-country={country.toLowerCase()}>
+          <div class="flex items-baseline justify-between border-b border-slate-200 pb-2 mb-4">
+            <h2 class="text-xl font-semibold text-slate-900">{country}</h2>
+            <span class="text-xs text-slate-500">{cities.length} {cities.length === 1 ? "city" : "cities"}</span>
+          </div>
+          <ul class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-x-4 gap-y-2 text-sm">
+            {cities.map((city) => (
+              <li class="city-item" data-search={`${city.name} ${country}`.toLowerCase()}>
+                <a
+                  href={`/time/${city.slug}/`}
+                  class="text-blue-700 hover:text-blue-900 hover:underline underline-offset-2"
+                >
+                  {city.name}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </section>
+      ))}
+    </div>
+  </main>
+
+  <script is:inline>
+    const input = document.getElementById("directory-filter");
+    const status = document.getElementById("filter-status");
+    const sections = Array.from(document.querySelectorAll(".country-section"));
+
+    if (input) {
+      input.addEventListener("input", () => {
+        const q = input.value.trim().toLowerCase();
+        let visibleCities = 0;
+
+        sections.forEach((section) => {
+          const country = section.dataset.country || "";
+          const items = Array.from(section.querySelectorAll(".city-item"));
+          let sectionMatches = 0;
+
+          items.forEach((item) => {
+            const hay = item.dataset.search || "";
+            const match = !q || hay.includes(q) || country.includes(q);
+            item.style.display = match ? "" : "none";
+            if (match) {
+              sectionMatches++;
+              visibleCities++;
+            }
+          });
+
+          section.style.display = sectionMatches > 0 ? "" : "none";
+        });
+
+        if (status) {
+          if (q) {
+            status.textContent = `Showing ${visibleCities} matching ${visibleCities === 1 ? "city" : "cities"}`;
+            status.classList.remove("hidden");
+          } else {
+            status.classList.add("hidden");
+          }
+        }
+      });
+    }
+  </script>
+</Layout>
