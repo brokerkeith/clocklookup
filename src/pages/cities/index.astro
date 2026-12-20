@@ -1,11 +1,11 @@
 ﻿---
 import Layout from "../../layouts/Layout.astro";
-import { majorCities, type CityInfo } from "../../data/cities";
+import { allCities, type CityInfo } from "../../data/cities";
 
 // Deduplicate by slug and sort countries A-Z, cities A-Z
 const seen = new Set<string>();
 const uniqueCities: CityInfo[] = [];
-for (const city of majorCities) {
+for (const city of allCities) {
   if (!seen.has(city.slug)) {
     seen.add(city.slug);
     uniqueCities.push(city);
@@ -14,7 +14,7 @@ for (const city of majorCities) {
 
 const byCountry = new Map<string, CityInfo[]>();
 for (const city of uniqueCities) {
-  const country = city.country.trim();
+  const country = (city.country || "Other").trim();
   if (!byCountry.has(country)) byCountry.set(country, []);
   byCountry.get(country)!.push(city);
 }
