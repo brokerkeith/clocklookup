@@ -1497,7 +1497,7 @@ export const batch17: CityInfo[] = [
   { slug: "woodburn-or-us", name: "Woodburn", country: "United States", timeZone: "America/Los_Angeles", summary: "North Willamette Valley agricultural-processing, retail-outlet, and I-5 corridor hub in Oregon." },
   { slug: "lacey-wa-us", name: "Lacey", country: "United States", timeZone: "America/Los_Angeles", summary: "Thurston County fulfillment-logistics, healthcare, and south Puget Sound commercial hub in Washington." }
 ];
-export const allCities: CityInfo[] = [
+const rawCities: CityInfo[] = [
   ...majorCities,
   ...(batch1 as CityInfo[]),
   ...(batch2 as CityInfo[]),
@@ -1515,5 +1515,21 @@ export const allCities: CityInfo[] = [
   ...(batch14 as CityInfo[]),
   ...(batch15 as CityInfo[]),
   ...(batch16 as CityInfo[]),
-  ...(batch17 as CityInfo[]) 
-];        
+  ...(batch17 as CityInfo[]),
+];
+
+const batchSlugs = new Set(
+  rawCities.slice(majorCities.length).map((c) => c.slug)
+);
+
+const seenSlugs = new Set<string>();
+export const allCities: CityInfo[] = rawCities.filter((city, index) => {
+  const isLegacyMajor = index < majorCities.length;
+  const hasCountrySlug = [...batchSlugs].some((slug) =>
+    slug.startsWith(`${city.slug}-`)
+  );
+  if (isLegacyMajor && hasCountrySlug) return false;
+  if (seenSlugs.has(city.slug)) return false;
+  seenSlugs.add(city.slug);
+  return true;
+});
